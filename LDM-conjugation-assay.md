@@ -1,15 +1,10 @@
-### Contents:
+### Overview:
 
-* [ Compartment Model ](#compartments)
+* [ Preparation of bacterial cultures ](#Preparation of bacterial cultures)
    * [ Disease States ](#compartments-disease)
    * [ Quarantine States ](#compartments-quarantine)
 * [ Stochastic Network Model Implementation ](#netmodel)
    * [ Contact Networks ](#netmodel-networks)
-   * [ Dynamics ](#netmodel-dynamics)
-   * [ Heterogeneity ](#netmodel-hetero)
-   * [ Transmission ](#netmodel-transmission)
-   * [ Interventions (Testing, Tracing, Isolation, Distancing) ](#netmodel-tti)
-   * [ Model Equations ](#netmodel-equations)
 
-<a name="compartments"></a>
-## Compartment Model
+<a name="Preparation of bacterial cultures"></a>
+## Preparation of bacterial cultures
