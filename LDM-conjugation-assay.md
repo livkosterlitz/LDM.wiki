@@ -1,6 +1,6 @@
 ### Overview:
 
-* [ Preparation of bacterial cultures ](#Preparation of bacterial cultures)
+* [ Preparation of bacterial cultures ](#Preparation-of-bacterial-cultures)
    * [ Disease States ](#compartments-disease)
    * [ Quarantine States ](#compartments-quarantine)
 * [ Stochastic Network Model Implementation ](#netmodel)
