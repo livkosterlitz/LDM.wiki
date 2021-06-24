@@ -1,7 +1,7 @@
 [Protocol overview](Home)
 
-**Part 1. Characterizing cell types**
- - [Characterize cell types](Characterize-cell-types)
+**Part 1. Validating selection scheme**
+ - [Validating selection scheme](Validating-selection-scheme)
 
 **Part 2. Determining the conjugation window**
  - [Conjugation window](LDM-conjugation-window)
