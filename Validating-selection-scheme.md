@@ -12,7 +12,7 @@
 
 > <a name="1.2."></a> 1.2. Inoculate the donor (BK450) and recipient (BK451) into the appropriate wells from each freezer stock using a sterile pipette tip.
 <p align="center">
-  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_overnight/Images/Plate_generic_map.png">
+  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_overnight/Images/Plate_generic_overnight_map.png">
 </p>  
 
 <a name="2"></a> 2. Incubate cultures.
