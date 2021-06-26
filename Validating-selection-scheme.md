@@ -1,6 +1,8 @@
 ## Overview of validating selection scheme:
 
-[Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [2](#2))
+* [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))
+
+* [Collect bacterial densities](#Collect-bacterial-densities) ([Step 6](#6))
 
 ## Protocol for validating selection scheme:
 <a name="Preparation-of-bacterial-cultures"></a> **Preparation of bacterial cultures** _Timing: 2 d (5 min, overnight incubation, 5 min, overnight incubation)_
@@ -27,7 +29,7 @@
 > <a name="3.2"></a> 3.2. Transfer 2.5 ul (1:100 dilution) from the overnight donor and recipient cultures seperately into the appropriate wells. 
 
 <a name="4"></a> 4. Mix at a 1:1 ratio the donor and recipient cultures in [Step 1](#1) to create three replicate mating cultures (gray-shading).
-* _Note: These mating cultures allow for plasmid conjugation between donors and recipients to create transconjugants. This will (1) verify that transconjugants can form in the liquid condition, and (2) generate the transconjugant strain that will verify the tranconjugant-selecting conditions during the MIC assay._
+* _Note: These mating cultures allow for plasmid conjugation between donors and recipients to create transconjugants. This will (1) verify that transconjugants can form in the liquid condition, and (2) generate the transconjugant strain that will verify the transconjugant-selecting conditions during the MIC assay._
 
 <p align="center">
   <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_transfers/Images/Plate_generic_transfer_map_.png">
@@ -35,8 +37,18 @@
 
 > <a name="4.1"></a> 4.1. Transfer 1.25 ul from the overnight donor cultures into the mating wells.
 
-> <a name="4.2"></a> 4.2. Transfer 1.25 ul from the overnight recipient cultures into the same wells as [Step 4.1](#4.1).
+> <a name="4.2"></a> 4.2. Transfer 1.25 ul from the overnight recipient cultures into the same mating wells as [Step 4.1](#4.1).
 
 <a name="5"></a> 5. Incubate cultures.
 
 > <a name="5.1"></a> 5.1. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
+
+<a name="Collect-bacterial-densities"></a> **Collect bacterial densities** _Timing: 30 min_
+
+
+
+
+
+
+
+
