@@ -1,10 +1,10 @@
-## Overview of validating selection scheme:
+## Overview
 
 * [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))
 
 * [Collect bacterial densities](#Collect-bacterial-densities) ([Step 6](#6))
 
-## Protocol for validating selection scheme:
+## Protocol
 <a name="Preparation-of-bacterial-cultures"></a> **Preparation of bacterial cultures** _Timing: 2 d (5 min, overnight incubation, 5 min, overnight incubation)_
 
 <a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red) and recipients (blue). Supplement the donor culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
@@ -45,9 +45,15 @@
 
 <a name="Collect-bacterial-densities"></a> **Collect bacterial densities** _Timing: 30 min_
 
+<a name="6"></a> 6. Determine the overnight culture density for the donor and the recipient cultures created in [Step 4](#4).
+* _Note: Gathering density information for the donors and the recipients can help the experimenter tailor the next phase of the assay most effectively._
 
+> <a name="6.1"></a> 6.1. Add 270 μl of sterile saline to all wells in two columns in a standard microtiter plate, one column for diluting the donor culture and one column for the recipient culture. 
 
+> <a name="6.2"></a> 6.2. Add 30 ul of saturated culture (donor and recipient) into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
 
+> <a name="6.3"></a> 6.3. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step, using fresh tips each time, until the tenfold dilution gradient is complete. 
+>> I typically mix each sample ten times per dilution to ensure complete mixing.
 
 
 
