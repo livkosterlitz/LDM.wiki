@@ -56,7 +56,7 @@
   <img width="300" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/MIC_plate.png">
 </p>  
 
-* <a name="6.2"></a> 6.2. Dilute the donor, recipient and mating cultures created in [Step 3 and 4](#3) and inoculate the MIC plate with the dilute cultures in the appropriate columns. <br /> _Note: If transconjugants are at too low of a percentage in the mating cultures, a transconjugant may not get into the MIC microtiter plate if the dilution factor is too large. Thus, the MIC for the "transconjugant" may appear to be equal to th emaximum MIC of the donors and recipients. In this case, a mating culture should be plated on transconjugant-selecting agar plates to isolage a transconjugant and then determine the MIC._
+* <a name="6.2"></a> 6.2. Dilute the donor, recipient and mating cultures created in [Step 3 and 4](#3) and inoculate the MIC plate with the dilute cultures in the appropriate columns. <br /> _Note: If transconjugants are at too low of a percentage in the mating cultures, a transconjugant may not get into the MIC microtiter plate if the dilution factor is too large. Thus, the MIC for the "transconjugant" may appear to be equal to the maximum MIC of the donors and recipients. In this case, a mating culture should be plated on transconjugant-selecting agar plates to isolate a transconjugant and then determine the MIC._
 
 <p align="center">
   <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/innoculated_MIC_plate.png">
