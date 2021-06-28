@@ -132,6 +132,8 @@
 
 >> <a name="9.a"></a> 9.a. Count and [record](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/recorded_density_plating.pdf) the colony number and its corresponding dilution. 
 
->> <a name="9.b"></a> 9.b. Calculate cell density (CFUs per ml) by multiplying by the inverse dilution factor and by the inverse plating volume. 
+>> <a name="9.b"></a> 9.b. Calculate cell density (CFUs per ml) taking into account the dilution factor and the plating volume.
+
+>> <a name="9.c"></a> 9.c. Plot the cell density overtime to determine the lag and exponential phase timing. 
 
 
