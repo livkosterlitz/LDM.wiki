@@ -46,7 +46,7 @@
 
 ***
 
-<a name="Estimate-MIC"></a> **Estimate minimum inhibitory concentration (MIC)** _Timing: ----- min_
+<a name="Estimate-MIC"></a> **Estimate minimum inhibitory concentration (MIC)** _Timing: 1 d (1 h, overnight incubation)_
 
 <a name="6"></a> 6. Determine the minimum inhibitory concentration (MIC) for all cell types (donors, recipients, and transconjugants) using transconjugant selection (i.e., selection for recipient host and for donor plasmid). <br />_Note: The MIC needs to be in the growth format planned for the remaining phases (container, temperature, growth medium type, etc.) Since drug interaction effects can occur, it is not appropriate to assume that the MIC values established for two strains with a single selectable marker can be combined to yield conditions that will inhibit a strain with both selectable markers (i.e., the MIC for the donor and the recipient are not necessarily concentrations that will inhibit the transconjugants)._
 
