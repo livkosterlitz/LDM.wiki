@@ -3,7 +3,7 @@
 | Day | Steps | 
 | :--- | :--- | 
 | Day 1 | [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
-| Day 2 | [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 6](#6)) <br /> [Collect bacterial growth curves](#Collect-bacterial-growth-curves) | 
+| Day 2 | [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 6](#6)) <br /> [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 7](#7))| 
 | Day 3 | [Calculate bacterial growth curves] <br /> [Determine MIC]| 
 
 ## Protocol
@@ -86,7 +86,12 @@
 
 <a name="Collect-bacterial-growth-curves"></a> **Collect bacterial growth curves** _Timing: ------ min_
 
-<a name="7"></a> 7. 
+<a name="7"></a> 7. Collect bacterial growth curves for donors and recipients. <br /> _Note:  In the next phases of the protocol, the donors and recipient strains need to grow through the lag phase and be mixed in the exponential phase. The length of the lag phase may differ between donors and recipients._
+
+* <a name="7.1"></a> 7.1. Dilute the donor, recipient, and mating cultures created in [Step 3 and 4](#3) and inoculate a 96-well microtiter plate with the dilute cultures in the appropriate columns.
+
+* <a name="7.2"></a> 7.2. Sample 
+
 
 
 
