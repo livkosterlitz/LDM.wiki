@@ -128,5 +128,10 @@
 
 <a name="Analyze-bacterial-growth-curves"></a> **Analyze bacterial growth curves** _Timing:_
 
-<a name="9"></a> 9. 
+<a name="9"></a> 9. Calculate the length of the lag phase for the donor and the recipient strains.
+
+>> <a name="9.a"></a> 9.a. Count and [record](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/recorded_density_plating.pdf) the colony number and its corresponding dilution. 
+
+>> <a name="9.b"></a> 9.b. Calculate cell density (CFUs per ml) by multiplying by the inverse dilution factor and by the inverse plating volume. 
+
 
