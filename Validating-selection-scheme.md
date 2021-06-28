@@ -56,7 +56,7 @@
   <img width="300" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/MIC_plate.png">
 </p>  
 
->> <a name="6.1.a"></a> 6.1.a. Prepare the transconjugant-selecting medium to be evaluated, 60 μg/ml tetracycline (Tet) + 200 μg/ml streptomycin (Str), at 2X the concenctration (120 μg/ml Tet + 400 μg/ml Str) by diluting enough stock Tet (15 mg/ml) and Str (100mg/ml) in sterile growth medium to obtain 300 μl for each MIC replicate. 
+>> <a name="6.1.a"></a> 6.1.a. Prepare the transconjugant-selecting medium to be evaluated, 60 μg/ml tetracycline (Tet) + 200 μg/ml streptomycin (Str), at 2X the concenctration (120 μg/ml Tet + 400 μg/ml Str) by diluting enough Tet (15 mg/ml) and Str (100mg/ml) stock in sterile growth medium to obtain 300 μl for each MIC replicate. 
 
 >> <a name="6.1.b"></a> 6.1.b. Add 300 μl of the 2X transconjugant-selecting medium to the first well in the each column of the 96-well microtiter plate, which will correspond to the highest concentration. 
 
@@ -64,11 +64,15 @@
 
 >> <a name="6.1.d"></a> 6.1.d. Twofold serially dilute by taking 150 μl of the 2X concentrated culture from the first well into the second well in the column by mixing extensively with the 150 μl of sterile growth medium. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step until the twofold dilution gradient is complete. <br /> _Note: the last well in each column is not included in the twofold dilution gradient and will be bacterial growth and sterile media controls._ <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing._
 
-* <a name="6.2"></a> 6.2. Dilute the donor, recipient, and mating cultures created in [Step 3 and 4](#3) and inoculate the MIC plate with the dilute cultures in the appropriate columns. <br /> _Note: If transconjugants are at too low of a percentage in the mating cultures, a transconjugant may not get into the MIC microtiter plate if the dilution factor is too large. Thus, the MIC for the "transconjugant" may appear to be equal to the maximum MIC of the donors and recipients. In this case, a mating culture should be plated on transconjugant-selecting agar plates to isolate a transconjugant and then determine the MIC._
+* <a name="6.2"></a> 6.2. Dilute the donor, recipient, and mating cultures created in [Step 3 and 4](#3) and inoculate the MIC plate with the dilute cultures in the appropriate columns. <br /> _Note: If transconjugants are at too low of a percentage in the mating cultures, transconjugants may not get into the MIC microtiter plate if the dilution factor is too large. Thus, the MIC for the "transconjugant" may appear to be equal to the maximum MIC of the donors and recipients. In this case, a mating culture should be plated on transconjugant-selecting agar plates to isolate a transconjugant and then determine the MIC._
 
 <p align="center">
   <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/innoculated_MIC_plate.png">
 </p>  
+
+>> <a name="6.2.a"></a> 6.2.a. Prepare the donor, recipient, and mating cultures to be evaluated by diluting (1:100) enough saturated overnight culture from [Step 3 and 4](#3) in sterile growth medium to obtain 150 μl for each MIC sample well. 
+
+>> <a name="6.2.b"></a> 6.2.b. Add 150 ul of diluted cultures to all wells in designated columns in the MIC plate.
 
 * <a name="6.3"></a> 6.3. Incubate the MIC microtiter plate. 
 
@@ -76,34 +80,14 @@
   <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/incubated_MIC_plate.png">
 </p>  
 
+>> <a name="6.3.a"></a> 6.3.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
+
 ***
 
 <a name="Collect-bacterial-growth-curves"></a> **Collect bacterial growth curves** _Timing: ------ min_
 
 <a name="7"></a> 7. 
 
-
-
-
-
-
-
-
-***
-
-<a name="6"></a> 6. Determine the overnight culture density for the donor and the recipient cultures created in [Step 4](#4).
-* _Note: Gathering density information for the donors and the recipients can help the experimenter tailor the next phase of the assay most effectively._
-
-> <a name="6.1"></a> 6.1. Add 270 μl of sterile saline to all wells in two columns in a standard microtiter plate, one column for diluting the donor culture and one column for the recipient culture. 
-
-> <a name="6.2"></a> 6.2. Add 30 ul of saturated culture (donor and recipient) into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
-
-> <a name="6.3"></a> 6.3. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step, using fresh tips each time, until the tenfold dilution gradient is complete. 
->> Note: I typically mix each sample ten times per dilution to ensure complete mixing.
-
-> <a name="6.4"></a> 6.4. Plate 10<sup>-5</sup> and 10<sup>-6</sup> dilutions by dispersing 100 μl of each dilution onto the appropriate marked agar growth plates according to the [plating scheme](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_densities/density_plating.pdf). Spread the dilution over the plate by shaking with beads or using a spreader. 
-
-> <a name="6.5"></a> 6.5. Incubation the plates overnight at 37°C to allow colonies to form. 
 
 
 
