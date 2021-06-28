@@ -62,8 +62,7 @@
 
 >> <a name="6.1.c"></a> 6.1.c. Add 150 ul of sterile growth medium to all other sample wells in the plate.
 
->> <a name="6.1.d"></a> 6.1.d. Twofold serially dilute by taking 150 μl of the 2X concentrated culture from the first well into the second well in the column by mixing extensively with the 150 μl of sterile growth medium. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step until the twofold dilution gradient is complete a. Note: the last well in each column is not included in the twofold dilution gradient and will be bacterial growth and sterile media controls. 
->> Note: I typically mix each sample ten times per dilution to ensure complete mixing.
+>> <a name="6.1.d"></a> 6.1.d. Twofold serially dilute by taking 150 μl of the 2X concentrated culture from the first well into the second well in the column by mixing extensively with the 150 μl of sterile growth medium. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step until the twofold dilution gradient is complete. <br /> _Note: the last well in each column is not included in the twofold dilution gradient and will be bacterial growth and sterile media controls._ <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing._
 
 * <a name="6.2"></a> 6.2. Dilute the donor, recipient, and mating cultures created in [Step 3 and 4](#3) and inoculate the MIC plate with the dilute cultures in the appropriate columns. <br /> _Note: If transconjugants are at too low of a percentage in the mating cultures, a transconjugant may not get into the MIC microtiter plate if the dilution factor is too large. Thus, the MIC for the "transconjugant" may appear to be equal to the maximum MIC of the donors and recipients. In this case, a mating culture should be plated on transconjugant-selecting agar plates to isolate a transconjugant and then determine the MIC._
 
