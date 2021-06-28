@@ -126,7 +126,7 @@
 
 ***
 
-<a name="Analyze-bacterial-growth-curves"></a> **Analyze bacterial growth curves** _Timing:_
+<a name="Analyze-bacterial-growth-curves"></a> **Analyze bacterial growth curves** _Timing: 2 h_
 
 <a name="9"></a> 9. Calculate the length of the lag phase for the donor and the recipient strains.
 
