@@ -90,12 +90,29 @@
 
 * <a name="7.1"></a> 7.1. Dilute the donor, recipient, and mating cultures created in [Step 3 and 4](#3) and inoculate a 96-well microtiter plate with the dilute cultures in the appropriate columns.
 
+<p align="center">
+  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Images/innoculate_bacterial_growth_plate.png">
+</p>  
+
 >> <a name="7.1.a"></a> 7.1.a. Prepare the donor and recipient cultures to be evaluated by diluting (1:100) enough saturated overnight culture from [Step 3 and 4](#3) in sterile growth medium to obtain 250 μl for each time sample. 
 
 >> <a name="7.1.b"></a> 7.1.b. Add 250 ul of diluted cultures to all wells in designated columns in the bacterial growth plate.
 
-* <a name="7.2"></a> 7.2. Determine the culture density for the donor and the recipient cultures at consistent time intervals, one time interval corresponds to one row in the microtiter plate. Repeat this step for each time sample. 
+* <a name="7.2"></a> 7.2. Determine the culture density for the donor and the recipient cultures created in [Step 7.1](#7.1) at consistent time intervals, one time interval corresponds to one row in the microtiter plate. Repeat this step for each time sample. 
 
+<p align="center">
+  <img width="800" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Images/sampling_bacterial_growth_plate.png">
+</p>  
+
+>> <a name="7.2.a"></a> 7.2.a. Add 270 μl of sterile saline to all wells in one column in a standard microtiter plate for each sample.
+
+>> <a name="7.2.b"></a> 7.2.b. Add 30 ul of saturated culture (donor or recipient) into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
+
+>> <a name="7.2.c"></a> 7.2.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step, using fresh tips each time, until the tenfold dilution gradient is complete. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
+
+>> <a name="7.2.d"></a> 7.2.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_densities/density_plating.pdf). Spread the dilution over the plate by shaking with beads or using a spreader. 
+
+>> <a name="7.2.d"></a> 7.2.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
 
 
