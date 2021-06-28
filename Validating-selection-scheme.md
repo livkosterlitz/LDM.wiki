@@ -120,7 +120,9 @@
 
 <a name="8"></a> 8. Calculate the transconjugant selection MIC for each cell type by analyzing the MIC microtiter plate created in [Step 6](#6) <br /> _Note: The transconjugant-selecting concentration to be chosen for the next phase of the protocol should be below the MIC for transconjugants and above the MIC for the donors and the recipients._
 
->> <a name="8.a"></a> 8.a. 
+>> <a name="8.a"></a> 8.a. [Record the turbidity](https://github.com/livkosterlitz/LDMprotocol/tree/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Raw_spec_data) information for the MIC plate using a spectrophotometer. 
+
+>> <a name="8.b"></a> 8.b. [Analyze the turbidity](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/analyzed_MIC_data.pdf) information to select the transconjugant-selecting concentration, Tet 7.5 μg/ml : Str 25 μg/ml. 
 
 ***
 
