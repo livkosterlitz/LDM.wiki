@@ -4,7 +4,7 @@
 | :--- | :--- | 
 | Day 1 | [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
 | Day 2 | [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 6](#6)) <br /> [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 7](#7))| 
-| Day 3 | [Determine MIC](Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](Analyze-bacterial-growth-curves) ([Step 9](#9))| 
+| Day 3 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 9](#9))| 
 
 ## Protocol
 
