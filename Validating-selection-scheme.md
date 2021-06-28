@@ -84,13 +84,17 @@
 
 ***
 
-<a name="Collect-bacterial-growth-curves"></a> **Collect bacterial growth curves** _Timing: ------ min_
+<a name="Collect-bacterial-growth-curves"></a> **Collect bacterial growth curves** _Timing: 1 d (cycle between 5 min and 1 h incubations until last sampling time, overnight incubation)_
 
 <a name="7"></a> 7. Collect bacterial growth curves for donors and recipients. <br /> _Note:  In the next phases of the protocol, the donors and recipient strains need to grow through the lag phase and be mixed in the exponential phase. The length of the lag phase may differ between donors and recipients._
 
 * <a name="7.1"></a> 7.1. Dilute the donor, recipient, and mating cultures created in [Step 3 and 4](#3) and inoculate a 96-well microtiter plate with the dilute cultures in the appropriate columns.
 
-* <a name="7.2"></a> 7.2. Sample 
+>> <a name="7.1.a"></a> 7.1.a. Prepare the donor and recipient cultures to be evaluated by diluting (1:100) enough saturated overnight culture from [Step 3 and 4](#3) in sterile growth medium to obtain 250 μl for each time sample. 
+
+>> <a name="7.1.b"></a> 7.1.b. Add 250 ul of diluted cultures to all wells in designated columns in the bacterial growth plate.
+
+* <a name="7.2"></a> 7.2. Determine the culture density for the donor and the recipient cultures at consistent time intervals, one time interval corresponds to one row in the microtiter plate. Repeat this step for each time sample. 
 
 
 
