@@ -4,7 +4,7 @@
 | :--- | :--- | 
 | Day 1 | [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
 | Day 2 | [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 6](#6)) <br /> [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 7](#7))| 
-| Day 3 | [Calculate bacterial growth curves] <br /> [Determine MIC]| 
+| Day 3 | [Determine MIC](Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](Analyze-bacterial-growth-curves) ([Step 9](#9))| 
 
 ## Protocol
 
@@ -112,9 +112,19 @@
 
 >> <a name="7.2.d"></a> 7.2.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_densities/density_plating.pdf). Spread the dilution over the plate by shaking with beads or using a spreader. 
 
->> <a name="7.2.d"></a> 7.2.e. Incubate the plates overnight at 37°C to allow colonies to form. 
+>> <a name="7.2.e"></a> 7.2.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
+***
 
+<a name="Determine-MIC"></a> **Determine MIC** _Timing: 30 min_
 
+<a name="8"></a> 8. Calculate the transconjugant selection MIC for each cell type by analyzing the MIC microtiter plate created in [Step 6](#6) <br /> _Note: The transconjugant-selecting concentration to be chosen for the next phase of the protocol should be below the MIC for transconjugants and above the MIC for the donors and the recipients._
 
+>> <a name="8.a"></a> 8.a. 
+
+***
+
+<a name="Analyze-bacterial-growth-curves"></a> **Analyze bacterial growth curves** _Timing:_
+
+<a name="9"></a> 9. 
 
