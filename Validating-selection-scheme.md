@@ -17,7 +17,7 @@
 
 > <a name="1.a"></a> 1.a. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_overnight/Plate_map_overnight_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
 >> * Avoid using the outer wells of the microtiter plate due to evaporation from these wells. 
->> * Avoid inoculating cultures in adjacent wells and surround the culture well with the sterile medium as contamination controls.
+>> * Avoid inoculating cultures in adjacent wells and surround the culture well with sterile growth medium for contamination controls.
 > <a name="1.b"></a> 1.b. Inoculate the donor (BK450) and the recipient (BK451) into the appropriate wells from each freezer stock using a sterile pipette tip.
 
 <a name="2"></a> 2. Incubate cultures.
