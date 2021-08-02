@@ -2,13 +2,15 @@
 
 | Day | Steps | 
 | :--- | :--- | 
-| Day 1 | [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
-| Day 2 | [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 6](#6)) <br /> [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 7](#7))| 
-| Day 3 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 9](#9))| 
+| Day 1-2 | [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
+| Day 3 | [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 6](#6)) <br /> [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 7](#7))| 
+| Day 4 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 9](#9))| 
 
 ## Protocol
 
-<a name="Preparation-of-bacterial-cultures"></a> **Preparation of bacterial cultures** _Timing: 2 d (5 min, overnight incubation, 5 min, overnight incubation)_
+### <a name="Preparation-of-bacterial-cultures"></a> **Preparation of bacterial cultures** _Timing: 2 d (5 min, overnight incubation, 5 min, overnight incubation)_
+
+**Day 1**
 
 <a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red) and recipients (blue). Supplement the donor culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
 <p align="center">
@@ -17,12 +19,15 @@
 
 > <a name="1.a"></a> 1.a. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_overnight/Plate_map_overnight_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
 >> * Avoid using the outer wells of the microtiter plate due to evaporation from these wells. 
->> * Avoid inoculating cultures in adjacent wells and surround the culture well with sterile growth medium for contamination controls.
+>> * Avoid inoculating cultures in adjacent wells and surround the culture wells with sterile growth medium for contamination controls.
+
 > <a name="1.b"></a> 1.b. Inoculate the donor (BK450) and the recipient (BK451) into the appropriate wells from each freezer stock using a sterile pipette tip.
 
 <a name="2"></a> 2. Incubate cultures.
 
 > <a name="2.a"></a> 2.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
+
+**Day 2**
 
 <a name="3"></a> 3. Transfer the donor and recipient cultures created in [Step 1](#1) by inoculating fresh growth medium. Supplement the donor culture medium with the appropriate selection to maintain the plasmid. 
 
@@ -46,17 +51,19 @@
 
 ***
 
-<a name="Estimate-MIC"></a> **Estimate minimum inhibitory concentration (MIC)** _Timing: 1 d (1 h, overnight incubation)_
+### <a name="Estimate-MIC"></a> **Estimate minimum inhibitory concentration (MIC)** _Timing: 1 d (1 h, overnight incubation)_
+
+**Day 3**
 
 <a name="6"></a> 6. Determine the minimum inhibitory concentration (MIC) for all cell types (donors, recipients, and transconjugants) using transconjugant selection (i.e., selection for recipient host and for donor plasmid). <br />_Note: The MIC needs to be in the growth format planned for the remaining phases (container, temperature, growth medium type, etc.) Since drug interaction effects can occur, it is not appropriate to assume that the MIC values established for two strains with a single selectable marker can be combined to yield conditions that will inhibit a strain with both selectable markers (i.e., the MIC for the donor and the recipient are not necessarily concentrations that will inhibit the transconjugants)._
 
-* <a name="6.1"></a> 6.1. Create the MIC microtiter plate with a twofold gradient of transconjugant-selecting medium. 
+* <a name="6.1"></a> 6.1. Create the MIC microtiter plate with a two-fold gradient of transconjugant-selecting medium. 
 
 <p align="center">
   <img width="300" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/MIC_plate.png">
 </p>  
 
->> <a name="6.1.a"></a> 6.1.a. Prepare the transconjugant-selecting medium to be evaluated, 60 μg/ml tetracycline (Tet) + 200 μg/ml streptomycin (Str), at 2X the concenctration (120 μg/ml Tet + 400 μg/ml Str) by diluting enough Tet (15 mg/ml) and Str (100mg/ml) stock in sterile growth medium to obtain 300 μl for each MIC replicate. 
+>> <a name="6.1.a"></a> 6.1.a. Prepare the transconjugant-selecting medium to be evaluated, 60 μg/ml tetracycline (Tet) + 200 μg/ml streptomycin (Str), at 2X the concentration (120 μg/ml Tet + 400 μg/ml Str) by diluting enough Tet (15 mg/ml) and Str (100mg/ml) stock in sterile growth medium to obtain 300 μl for each MIC replicate. 
 
 >> <a name="6.1.b"></a> 6.1.b. Add 300 μl of the 2X transconjugant-selecting medium to the first well in the each column of the 96-well microtiter plate, which will correspond to the highest concentration. 
 
