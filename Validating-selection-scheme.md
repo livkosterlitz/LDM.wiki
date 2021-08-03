@@ -152,7 +152,7 @@
 
 > <a name="9.b"></a> 9.b. Calculate cell density (CFUs per ml) taking into account the dilution factor and the plating volume.
 
-> <a name="9.c"></a> 9.c. [Plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density overtime to determine the lag and exponential phase timing. 
+> <a name="9.c"></a> 9.c. [Analyze](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis.R) cell density to calculate growth rate and to [plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density and growth rate overtime to determine the lag and exponential phase timing. 
 
 <p align="center">
   <img width="800" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.png">
