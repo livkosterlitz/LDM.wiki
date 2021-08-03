@@ -155,5 +155,5 @@
 > <a name="9.c"></a> 9.c. [Plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density overtime to determine the lag and exponential phase timing. 
 
 <p align="center">
-  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/collect_bacterial_growth_curves/Plots/Growth_curve_figure.png">
+  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.png">
 </p>  
