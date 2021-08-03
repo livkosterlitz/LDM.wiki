@@ -3,7 +3,7 @@
 | Day | Steps | 
 | :--- | :--- | 
 | Day 1-2 | [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
-| Day 3 | [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 6](#6)) <br /> [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 7](#7))| 
+| Day 3 | [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 6](#6)) <br /> [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 7](#7))| 
 | Day 4 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 9](#9))| 
 
 ## Protocol
@@ -14,9 +14,7 @@
 
 ### <a name="Preparation-of-bacterial-cultures"></a> **Preparation of bacterial cultures** 
 
-> _Timing: 2 d (5 min, overnight incubation, 5 min, overnight incubation)_
-
-**Day 1**
+**_Day 1 timing: 5 min, overnight incubation_**
 
 <a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red) and recipients (blue). Supplement the donor culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
 <p align="center">
@@ -33,7 +31,7 @@
 
 > <a name="2.a"></a> 2.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
 
-**Day 2**
+**_Day 2 timing: 5 min, overnight incubation_**
 
 <a name="3"></a> 3. Transfer the donor and recipient cultures created in [Step 1](#1) by inoculating fresh growth medium. Supplement the donor culture medium with the appropriate selection to maintain the plasmid. 
 
@@ -59,9 +57,7 @@
 
 ### <a name="Collect-bacterial-growth-curves"></a> **Collect bacterial growth curves** 
 
-> _Timing: 1 d (cycle between 5 min and 1 h incubations until last sampling time, overnight incubation)_
-
-**Day 3**
+**_Day 3 timing: cycle between 5 min and 1 h incubations until last sampling time, overnight incubation_**
 
 <a name="6"></a> 6. Collect bacterial growth curves for donors and recipients. <br /> _Note:  In the next phases of the protocol, the donors and recipient strains need to grow through the lag phase and be mixed in the exponential phase. The length of the lag phase may differ between donors and recipients._
 
@@ -95,9 +91,7 @@
 
 ### <a name="Estimate-MIC"></a> **Estimate minimum inhibitory concentration (MIC)** 
 
-> _Timing: 1 d (1 h, overnight incubation)_
-
-**Day 3 continued**
+**_Day 3 timing continued: 1 h, overnight incubation_**
 
 <a name="7"></a> 7. Determine the minimum inhibitory concentration (MIC) for all cell types (donors, recipients, and transconjugants) using transconjugant selection (i.e., selection for recipient host and for donor plasmid). <br />_Note: The MIC needs to be in the growth format planned for the remaining phases (container, temperature, growth medium type, etc.) Since drug interaction effects can occur, it is not appropriate to assume that the MIC values established for two strains with a single selectable marker can be combined to yield conditions that will inhibit a strain with both selectable markers (i.e., the MIC for the donor and the recipient are not necessarily concentrations that will inhibit the transconjugants)._
 
@@ -109,7 +103,7 @@
 
 >> <a name="7.1.a"></a> 7.1.a. Prepare the transconjugant-selecting medium to be evaluated, 60 μg/ml tetracycline (Tet) + 200 μg/ml streptomycin (Str), at 2X the concentration (120 μg/ml Tet + 400 μg/ml Str) by diluting enough Tet (15 mg/ml) and Str (100mg/ml) stock in sterile growth medium to obtain 500 μl for each MIC replicate. 
 
->> <a name="7.1.b"></a> 7.1.b. Add 500 μl of the 2X transconjugant-selecting medium to the first well in the each column of the 96-well deepwell plate, which will correspond to the highest concentration. 
+>> <a name="7.1.b"></a> 7.1.b. Add 1 ml of the 2X transconjugant-selecting medium to the first well in the each column of the 96-well deepwell plate, which will correspond to the highest concentration. 
 
 >> <a name="7.1.c"></a> 7.1.c. Add 500 ul of sterile growth medium to all other sample wells in the 96-well deepwell plate.
 
@@ -138,7 +132,7 @@
 
 ### <a name="Determine-MIC"></a> **Determine MIC** 
 
-> _Timing: 30 min_
+**_Day 4 timing: 30 min_**
 
 <a name="8"></a> 8. Calculate the transconjugant selection MIC for each cell type by analyzing the MIC microtiter plate created in [Step 7](#7) <br /> _Note: The transconjugant-selecting concentration to be chosen for the next phase of the protocol should be below the MIC for transconjugants and above the MIC for the donors and the recipients._
 
@@ -150,7 +144,7 @@
 
 ### <a name="Analyze-bacterial-growth-curves"></a> **Analyze bacterial growth curves** 
 
-> _Timing: 2 h_
+**_Day 4 timing continued: 2 h_**
 
 <a name="9"></a> 9. Calculate the length of the lag phase for the donor and the recipient strains.
 
