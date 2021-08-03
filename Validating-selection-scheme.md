@@ -6,6 +6,14 @@
 | Day 3 | [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 6](#6)) <br /> [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 7](#7))| 
 | Day 4 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 9](#9))| 
 
+## Materials
+
+* 
+
+## Equipment
+
+* 
+
 ## Protocol
 
 > The indented steps throughout the protocol are specific to the training strains, BK450 and BK451, to provide a concrete example. All of the indentations need to be adapted to the specific strains of interest. 
