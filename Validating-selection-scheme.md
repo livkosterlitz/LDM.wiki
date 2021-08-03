@@ -37,7 +37,7 @@
 
 > <a name="3.a"></a> 3.a. Add 247.5 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_transfers/Plate_map_transfer_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
 
-> <a name="3.b"></a> 3.b. Transfer 2.5 μl (1:100 dilution) from the overnight donor and recipient cultures seperately into the appropriate wells. 
+> <a name="3.b"></a> 3.b. Transfer 2.5 μl (1:100 dilution) from the overnight donor and recipient cultures separately into the appropriate wells. 
 
 <a name="4"></a> 4. Mix at a 1:1 ratio the donor and recipient cultures in [Step 1](#1) to create three replicate mating cultures (gray-shading). <br /> _Note: These mating cultures allow for plasmid conjugation between donors and recipients to create transconjugants. This will (1) verify that transconjugants can form in the liquid condition, and (2) generate the transconjugant strain that will verify the transconjugant-selecting conditions during the MIC assay._
 
