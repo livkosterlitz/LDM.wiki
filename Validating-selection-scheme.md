@@ -17,13 +17,13 @@
 * Saline Buffer
 * Antibiotics for strains of interest
 
-> * Tetracycline
-
-> Streptomycin
+> * Tetracycline 
+> * Streptomycin
 
 ## Equipment
 
-* 
+* Pipettes
+* Micro orbital plate shaker
 
 ## Protocol
 
