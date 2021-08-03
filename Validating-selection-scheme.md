@@ -136,9 +136,9 @@
 
 <a name="8"></a> 8. Calculate the transconjugant selection MIC for each cell type by analyzing the MIC microtiter plate created in [Step 7](#7) <br /> _Note: The transconjugant-selecting concentration to be chosen for the next phase of the protocol should be below the MIC for transconjugants and above the MIC for the donors and the recipients._
 
->> <a name="8.a"></a> 8.a. [Record the turbidity](https://github.com/livkosterlitz/LDMprotocol/tree/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Raw_spec_data) information for the MIC plate using a spectrophotometer. 
+> <a name="8.a"></a> 8.a. [Record the turbidity](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/analyzed_MIC_data.pdf) information from the MIC plate. 
 
->> <a name="8.b"></a> 8.b. [Analyze the turbidity](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/analyzed_MIC_data.pdf) information to select the transconjugant-selecting concentration, Tet 7.5 μg/ml : Str 25 μg/ml. 
+> <a name="8.b"></a> 8.b. Analyze the turbidity data to select the transconjugant-selecting medium concentration, Tet 7.5 μg/ml : Str 25 μg/ml. 
 
 ***
 
@@ -148,11 +148,11 @@
 
 <a name="9"></a> 9. Calculate the length of the lag phase for the donor and the recipient strains.
 
->> <a name="9.a"></a> 9.a. Count and [record](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/recorded_density_plating.pdf) the colony number and its corresponding dilution. 
+> <a name="9.a"></a> 9.a. Count and [record](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Example_data/recorded_density_plating.pdf) the colony number and its corresponding dilution. 
 
->> <a name="9.b"></a> 9.b. Calculate cell density (CFUs per ml) taking into account the dilution factor and the plating volume.
+> <a name="9.b"></a> 9.b. Calculate cell density (CFUs per ml) taking into account the dilution factor and the plating volume.
 
->> <a name="9.c"></a> 9.c. [Plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis/Growth_curve_figure.pdf) the cell density overtime to determine the lag and exponential phase timing. 
+> <a name="9.c"></a> 9.c. [Plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis/Growth_curve_figure.pdf) the cell density overtime to determine the lag and exponential phase timing. 
 
 <p align="center">
   <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis/Growth_curve_figure.png">
