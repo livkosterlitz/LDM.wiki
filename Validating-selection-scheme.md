@@ -1,4 +1,5 @@
 ## Overview
+> The indented steps throughout the protocol are specific to the training strains, BK450 and BK451, to provide a concrete example. All of the indentations need to be adapted to the specific strains of interest. 
 
 | Day | Steps | 
 | :--- | :--- | 
@@ -8,17 +9,23 @@
 
 ## Materials
 
-* 
+* Petri dishes
+* Pipette tips
+* Microtiter plates
+* Luria-Bertani (LB) broth
+* Luria-Bertani (LB) agar
+* Saline Buffer
+* Antibiotics for strains of interest
+
+> * Tetracycline
+
+> Streptomycin
 
 ## Equipment
 
 * 
 
 ## Protocol
-
-> The indented steps throughout the protocol are specific to the training strains, BK450 and BK451, to provide a concrete example. All of the indentations need to be adapted to the specific strains of interest. 
-
-***
 
 ### <a name="Preparation-of-bacterial-cultures"></a> **Preparation of bacterial cultures** 
 
