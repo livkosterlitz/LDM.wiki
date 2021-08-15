@@ -1,5 +1,5 @@
 ## Overview
-> The indented steps throughout the protocol are specific to the training strains, BK450 and BK451, to provide a concrete example. All of the indentations need to be adapted to the specific strains of interest. 
+> The indented steps throughout the protocol are specific to the training strains, BK450 - BK452, to provide a concrete example. All of the indentations need to be adapted to the specific strains of interest. 
 
 | Day | Steps | 
 | :--- | :--- | 
