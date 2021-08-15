@@ -3,7 +3,7 @@
 
 | Day | Steps | 
 | :--- | :--- | 
-| Day 1-2 | [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
+| Day 1-2 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
 | Day 3 | [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 6](#6)) <br /> [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 7](#7))| 
 | Day 4 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 9](#9))| 
 
@@ -27,7 +27,7 @@
 
 ## Protocol
 
-### <a name="Preparation-of-bacterial-cultures"></a> **Preparation of bacterial cultures** 
+### <a name="Prepare-bacterial-cultures"></a> **Prepare bacterial cultures** 
 
 **_Day 1 timing: 5 min, overnight incubation_**
 
