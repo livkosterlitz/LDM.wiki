@@ -3,8 +3,8 @@
 
 | Day | Steps | 
 | :--- | :--- | 
-| Day 1-2 | [Preparation of bacterial cultures](#Preparation-of-bacterial-cultures) ([Step 1](#1) - [4](#4))| 
-| Day 3 | | 
+| Day 1-2 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 1](#1) - [4](#4))| 
+| Day 3 | [Isolate bacterial cultures in exponential growth](#Isolate-bacterial-cultures-in-exponential-growth) ([Step 5](#5) - [6](#6)) <br />  [Estimate the conjugation window](#Estimate-the-conjugation-window) ([Step 7](#7) - [#](#))| 
 | Day 4 | | 
 
 ## Materials
@@ -13,7 +13,7 @@
 
 ## Protocol
 
-### <a name="Preparation-of-bacterial-cultures"></a> **Preparation of bacterial cultures** 
+### <a name="Prepare-bacterial-cultures"></a> **Prepare bacterial cultures** 
 
 **_Day 1 timing: 5 min, overnight incubation_**
 
@@ -34,7 +34,6 @@
 
 **_Day 2 timing: 5 min, overnight incubation_**
 
-
 <a name="3"></a> 3. Transfer the donor, recipient, and transconjugant cultures created in [Step 1](#1) by inoculating fresh growth medium. Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid. 
 
 > <a name="3.a"></a> 3.a. Add 247.5 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_transfers/Plate_map_transfer_cultures.pdf). Supplement the donor and transconjugant culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
@@ -46,3 +45,33 @@
 > <a name="4.a"></a> 4.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
 
 ***
+
+### <a name="Isolate-bacterial-cultures-in-exponential-growth"></a> **Isolate bacterial cultures in exponential growth** 
+
+**_Day 3 timing: 5 min, variable incubation_**
+
+<a name="5"></a> 5. Transfer the donor and recipient cultures created in [Step 3](#3) by inoculating fresh growth medium. 
+
+<a name="6"></a> 6. Incubate the donor and recipient cultures until both are in exponential growth phase. The incubation time for each strain was determined in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme).
+
+### <a name="Estimate-the-conjugation-window"></a> **Estimate the conjugation window** 
+
+<a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) and plate appropriate dilutions to determine densities.
+
+<a name="8"></a> 8. Mix a portion of corresponding donor and recipient dilution from [Step 7](#7) to create the mating cultures.
+
+<a name="9"></a> 9. Add the diluted mating cultures into the corresponding columns in a deep-well microtiter plate. <br /> _Note: Replicate wells are created for each density-time treatment which is a useful component of the experimental design to increase the likelihood of estimating the conjugation window._ <br /> _Note: The cultures will be diluted 1:10 with the transconjugant-selecting medium; therefore, the culture volume needs to allow for a 1:10 dilution in the deep-well microtiter plate._
+
+
+
+
+
+
+
+<a name="#"></a> #. Step
+
+<a name="#"></a> #. Step
+
+<a name="#"></a> #. Step
+
+<a name="#"></a> #. Step
