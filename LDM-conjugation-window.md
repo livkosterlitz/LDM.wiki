@@ -56,7 +56,7 @@
 
 ### <a name="Estimate-the-conjugation-window"></a> **Estimate the conjugation window** 
 
-**_Day 3 timing continued: ENTER HERE_**
+**_Day 3 timing continued: 30 min setup, 5 min manipulations with 1 hr incubation repeated 3 times_**
 
 <a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) and plate appropriate dilutions to determine densities.
 
@@ -84,11 +84,7 @@
 <img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Culture_density.png"> 
 </p>  
 
+<a name="11"></a> 11. Incubate the deep-well microtiter plate until turbidity is stable. <br /> _Note: Since the transconjugants are rare, it will take longer than usual for cultures to reach turbidity. Thus, even for fast-growing bacteria, this incubation may be longer than one day._ <br /> _Note: The donor and recipient control wells should stay clear throughout the incubation. If turbidity starts to occur, antibiotics may be degrading._
 
-<a name="#"></a> #. Step
 
-<a name="#"></a> #. Step
-
-<a name="#"></a> #. Step
-
-<a name="#"></a> #. Step
+<a name="#"></a> #. Add analysis steps when I have time
