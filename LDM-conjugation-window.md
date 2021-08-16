@@ -71,17 +71,18 @@
 
 * <a name="10.1"></a> 10.1. Mix the donor and recipient cultures created for the mating cultures in [Step 9](#9) into the corresponding well in the deep-well microtiter plate. <br /> _Note: The mating controls are created at each time point to confirm that plasmid conjugation is not occurring after the transconjugant-selecting medium is added._
 <p align="center">
-<img width="1000" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_controls.png"> 
+<img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_controls.png"> 
 </p>  
 
- 
 * <a name="10.2"></a> 10.2. Add transconjugant-selecting medium to dilute all the designated cultures wells ten-fold. 
 <p align="center">
-<img width="1000" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Transconjugant-selecting-medium.png"> 
+<img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Transconjugant-selecting-medium.png"> 
 </p>  
 
 * <a name="10.3"></a> 10.3. Determine the culture density for the donor and the recipient cultures.
-
+<p align="center">
+<img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Culture_density.png"> 
+</p>  
 
 
 <a name="#"></a> #. Step
