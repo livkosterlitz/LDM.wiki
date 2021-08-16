@@ -64,7 +64,7 @@
 
 <a name="9"></a> 9. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding columns in a deep-well microtiter plate. <br /> _Note: One deep well microtiter plate is used for each initial density tested._ <br /> _Note: Replicate mating wells are created for each density-time treatment which is a useful component of the experimental design to increase the likelihood of estimating the conjugation window._ <br /> _Note: The cultures will be diluted 1:10 with the transconjugant-selecting medium; therefore, the culture volume needs to allow for a 1:10 dilution in the deep-well microtiter plate._ 
 <p align="center">
-<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_plate_map_phase2.png"> 
+<img width="100%" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_plate_map_phase2.png"> 
 </p>  
 
 <a name="10"></a> 10. At each time point,
