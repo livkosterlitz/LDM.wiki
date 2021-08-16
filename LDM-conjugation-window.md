@@ -56,12 +56,16 @@
 
 ### <a name="Estimate-the-conjugation-window"></a> **Estimate the conjugation window** 
 
+**_Day 3 timing continued: ENTER HERE_**
+
 <a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) and plate appropriate dilutions to determine densities.
 
 <a name="8"></a> 8. Mix a portion of corresponding donor and recipient dilution from [Step 7](#7) to create the mating cultures.
 
 <a name="9"></a> 9. Add the diluted mating cultures into the corresponding columns in a deep-well microtiter plate. <br /> _Note: Replicate wells are created for each density-time treatment which is a useful component of the experimental design to increase the likelihood of estimating the conjugation window._ <br /> _Note: The cultures will be diluted 1:10 with the transconjugant-selecting medium; therefore, the culture volume needs to allow for a 1:10 dilution in the deep-well microtiter plate._
-
+<p align="center">
+<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/plate_map_conjugation_window.png"> 
+</p>  
 
 
 
