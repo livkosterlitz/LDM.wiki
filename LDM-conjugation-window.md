@@ -62,12 +62,16 @@
 
 <a name="8"></a> 8. Mix a portion of corresponding donor and recipient dilution from [Step 7](#7) to create the mating cultures.
 
-<a name="9"></a> 9. Add the diluted mating cultures into the corresponding columns in a deep-well microtiter plate. <br /> _Note: Replicate wells are created for each density-time treatment which is a useful component of the experimental design to increase the likelihood of estimating the conjugation window._ <br /> _Note: The cultures will be diluted 1:10 with the transconjugant-selecting medium; therefore, the culture volume needs to allow for a 1:10 dilution in the deep-well microtiter plate._
+<a name="9"></a> 9. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding columns in a deep-well microtiter plate. <br /> _Note: One deep well microtiter plate is used for each initial density tested._ <br /> _Note: Replicate mating wells are created for each density-time treatment which is a useful component of the experimental design to increase the likelihood of estimating the conjugation window._ <br /> _Note: The cultures will be diluted 1:10 with the transconjugant-selecting medium; therefore, the culture volume needs to allow for a 1:10 dilution in the deep-well microtiter plate._ 
 <p align="center">
 <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_plate_map_phase2.png"> 
 </p>  
 
+<a name="10"></a> 10. At each time point,
 
+* <a name="10.1"></a> 10.1. Mix the donor and recipient cultures created for the mating cultures in [Step 9](#9) into the corresponding well in the deep-well microtiter plate. <br /> _Note: The mating controls are created at each time point to confirm that plasmid conjugation is not occurring after the transconjugant-selecting medium is added._
+ 
+* <a name="10.2"></a> 10.2. Add transconjugant-selecting medium to dilute all the designated cultures wells ten-fold. 
 
 
 
