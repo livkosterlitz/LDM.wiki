@@ -70,19 +70,19 @@
 
 **_Day 3 timing continued: 30 min setup, 5 min with 1 hr incubation repeated 3 times_**
 
-<a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6).
+<a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) using pre-warmed growth medium.
 
 > **Execute all steps for both the donor (BK450) and the recipient (BK451).**
 
-> <a name="7.a"></a> 7.a. Add 270 μl of sterile LB medium to 1 well in standard microtiter plate.
+> <a name="7.a"></a> 7.a. Add 270 μl of pre-warmed sterile LB medium to 1 well in standard microtiter plate.
 
 > <a name="7.b"></a> 7.b. Add 30 μl of the bacterial culture in exponential growth into a microtiter well to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium to ensure a homogeneous solution.
 
-> <a name="7.c"></a> 7.c. Add 9.9 ml of sterile LB medium to a 15 ml falcon tube.
+> <a name="7.c"></a> 7.c. Add 9.9 ml of pre-warmed sterile LB medium to a 15 ml falcon tube.
 
 > <a name="7.d"></a> 7.d. Add 100 μl of the 10<sup>-1</sup> concentrated culture into the falcon tube to create a to create a 10<sup>-3</sup> concentrated culture. Mix by vortexing. 
 
-> <a name="7.e"></a> 7.e. Add 9 ml of sterile LB medium to a 15 ml falcon tube.
+> <a name="7.e"></a> 7.e. Add 9 ml of pre-warmed sterile LB medium to a 15 ml falcon tube.
 
 > <a name="7.d"></a> 7.d. Add 1 ml of the 10<sup>-3</sup> concentrated culture into the falcon tube to create a to create a 10<sup>-4</sup> concentrated culture. Mix by vortexing. 
 
