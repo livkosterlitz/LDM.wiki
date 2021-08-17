@@ -52,11 +52,17 @@
 
 <a name="5"></a> 5. Transfer the donor and recipient cultures created in [Step 3](#3) by inoculating fresh growth medium. 
 
-> <a name="5.a"></a> 5.a. FIGURE OUT HOW MUCH CULTURE WE NEED.
+> <a name="5.a"></a> 5.a. Add 270 μl of sterile LB medium to 3 wells in standard microtiter plate for both the donor (BK450) and the recipient (BK451).
+
+> <a name="5.b"></a> 5.b. For both the donor and recipient, add 30 μl of saturated culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium to ensure a homogeneous solution. 
+
+> <a name="5.c"></a> 5.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium. This can be done for the donors and recipients simultaneously by using a multichannel pipette. Repeat this step two more times using fresh tips to create a 10<sup>-4</sup>. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
+
+> <a name="5.d"></a> 5.d. For both the donor and recipient cultures, add 100 μl of the 10<sup>-4</sup> diluted culture to a well in a deep-well microtiter plate. 
 
 <a name="6"></a> 6. Incubate the donor and recipient cultures until both are in exponential growth phase. The incubation time for each strain was determined in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme).
 
-> <a name="6.a"></a> 6.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
+> <a name="6.a"></a> 6.a. Incubate the deep-well microtiter plate for 4 h at 37°C on a mini orbital shaker at 400rpm.
 
 ### <a name="Estimate-the-conjugation-window"></a> **Estimate the conjugation window** 
 
