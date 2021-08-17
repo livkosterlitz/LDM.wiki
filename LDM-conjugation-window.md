@@ -4,7 +4,7 @@
 | Day | Steps | 
 | :--- | :--- | 
 | Day 1-2 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 1](#1) - [4](#4))| 
-| Day 3 | [Isolate bacterial cultures in exponential growth](#Isolate-bacterial-cultures-in-exponential-growth) ([Step 5](#5) - [6](#6)) <br />  [Estimate the conjugation window](#Estimate-the-conjugation-window) ([Step 7](#7) - [#](#))| 
+| Day 3 | [Isolate bacterial cultures in exponential growth](#Isolate-bacterial-cultures-in-exponential-growth) ([Step 5](#5) - [6](#6)) <br />  [Estimate the conjugation window](#Estimate-the-conjugation-window) ([Step 7](#7) - [11](#11))| 
 | Day 4 | | 
 
 ## Materials
@@ -52,13 +52,21 @@
 
 <a name="5"></a> 5. Transfer the donor and recipient cultures created in [Step 3](#3) by inoculating fresh growth medium. 
 
+> <a name="5.a"></a> 5.a. FIGURE OUT HOW MUCH CULTURE WE NEED.
+
 <a name="6"></a> 6. Incubate the donor and recipient cultures until both are in exponential growth phase. The incubation time for each strain was determined in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme).
+
+> <a name="6.a"></a> 6.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
 
 ### <a name="Estimate-the-conjugation-window"></a> **Estimate the conjugation window** 
 
-**_Day 3 timing continued: 30 min setup, 5 min manipulations with 1 hr incubation repeated 3 times_**
+**_Day 3 timing continued: 30 min setup, 5 min with 1 hr incubation repeated 3 times_**
 
 <a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) and plate appropriate dilutions to determine densities.
+
+> <a name="7.a"></a> 7.a. Add ____ ul of LB medium to ____ falcon tubes. One dilution series needed for each cell type, donor and recipient.
+
+> <a name="7.b"></a> 7.b. Add ____ ul of bacterial cultures in exponential growth
 
 <a name="8"></a> 8. Mix a portion of corresponding donor and recipient dilution from [Step 7](#7) to create the mating cultures.
 
