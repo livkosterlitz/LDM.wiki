@@ -142,7 +142,7 @@
 
 >> <a name="10.3.c"></a> 10.3.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step, using fresh tips each time, until the tenfold dilution gradient is complete. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
 
->> <a name="10.3.d"></a> 10.3.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](). Spread the dilution over the plate by shaking with beads or using a spreader. 
+>> <a name="10.3.d"></a> 10.3.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Density_plating.pdf). Spread the dilution over the plate by shaking with beads or using a spreader. 
 
 >> <a name="10.3.e"></a> 10.3.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
