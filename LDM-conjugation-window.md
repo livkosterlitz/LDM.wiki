@@ -101,7 +101,7 @@
 
 > <a name="9.a"></a> 9.a. Pour the mating culture created in [Step 8](#8) into a sterile reservoir. 
 
-> <a name="9.b"></a> 9.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map]() using a multi-channel pipette.
+> <a name="9.b"></a> 9.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Plate_map_conjugation_window.pdf) using a multi-channel pipette.
 
 > <a name="9.c"></a> 9.c. Repeat [Step 9.a](#9.a) - [9.b](#9.b) with the appropriate dilutions of the donor and recipient cultures.
 
