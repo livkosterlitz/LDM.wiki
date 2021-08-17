@@ -70,7 +70,7 @@
 
 **_Day 3 timing continued: 30 min setup, 5 min with 1 hr incubation repeated 3 times_**
 
-<a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) and plate appropriate dilutions to determine densities.
+<a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6).
 
 > **Execute all steps for both the donor (BK450) and the recipient (BK451).**
 
@@ -97,6 +97,8 @@
 <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_plate_map_phase2.png"> 
 </p>  
 
+> NEED TO ADD STEPS HERE
+
 <a name="10"></a> 10. At each time point,
 
 * <a name="10.1"></a> 10.1. Mix the donor and recipient cultures created for the mating cultures in [Step 9](#9) into the corresponding well in the deep-well microtiter plate. <br /> _Note: The mating controls are created at each time point to confirm that plasmid conjugation is not occurring after the transconjugant-selecting medium is added._
@@ -104,15 +106,21 @@
 <img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_controls.png"> 
 </p>  
 
+>> NEED TO ADD STEPS HERE
+
 * <a name="10.2"></a> 10.2. Add transconjugant-selecting medium to dilute all the designated cultures wells ten-fold. 
 <p align="center">
 <img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Transconjugant-selecting-medium.png"> 
 </p>  
 
+>> NEED TO ADD STEPS HERE
+
 * <a name="10.3"></a> 10.3. Determine the culture density for the donor and the recipient cultures.
 <p align="center">
 <img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Culture_density.png"> 
 </p>  
+
+>> NEED TO ADD STEPS HERE
 
 <a name="11"></a> 11. Incubate the deep-well microtiter plate until turbidity is stable. <br /> _Note: Since the transconjugants are rare, it will take longer than usual for cultures to reach turbidity. Thus, even for fast-growing bacteria, this incubation may be longer than one day._ <br /> _Note: The donor and recipient control wells should stay clear throughout the incubation. If turbidity starts to occur, antibiotics may be degrading._
 
