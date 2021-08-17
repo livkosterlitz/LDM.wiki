@@ -52,15 +52,17 @@
 
 <a name="5"></a> 5. Transfer the donor and recipient cultures created in [Step 3](#3) by inoculating fresh growth medium. 
 
-> <a name="5.a"></a> 5.a. Add 270 μl of sterile LB medium to 3 wells in standard microtiter plate for both the donor (BK450) and the recipient (BK451).
+> **Execute all steps for both the donor (BK450) and the recipient (BK451).**
 
-> <a name="5.b"></a> 5.b. For both the donor and recipient, add 30 μl of saturated culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium to ensure a homogeneous solution. 
+> <a name="5.a"></a> 5.a. Add 270 μl of sterile LB medium to 4 wells in standard microtiter plate.
+
+> <a name="5.b"></a> 5.b. Add 30 μl of saturated culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium to ensure a homogeneous solution. 
 
 > <a name="5.c"></a> 5.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium. This can be done for the donors and recipients simultaneously by using a multichannel pipette. Repeat this step two more times using fresh tips to create a 10<sup>-4</sup>. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
 
-> <a name="5.d"></a> 5.d. For both the donor and recipient cultures, add 100 μl of the 10<sup>-4</sup> diluted culture to a well in a deep-well microtiter plate. 
+> <a name="5.d"></a> 5.d. Add 100 μl of the 10<sup>-4</sup> diluted culture to a well in a deep-well microtiter plate. 
 
-<a name="6"></a> 6. Incubate the donor and recipient cultures until both are in exponential growth phase. The incubation time for each strain was determined in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme).
+<a name="6"></a> 6. Incubate until the cultures are in exponential growth phase. The incubation time for each strain was determined in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme).
 
 > <a name="6.a"></a> 6.a. Incubate the deep-well microtiter plate for 4 h at 37°C on a mini orbital shaker at 400rpm.
 
@@ -70,11 +72,25 @@
 
 <a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) and plate appropriate dilutions to determine densities.
 
-> <a name="7.a"></a> 7.a. Add ____ ul of LB medium to ____ falcon tubes. One dilution series needed for each cell type, donor and recipient.
+> **Execute all steps for both the donor (BK450) and the recipient (BK451).**
 
-> <a name="7.b"></a> 7.b. Add ____ ul of bacterial cultures in exponential growth
+> <a name="7.a"></a> 7.a. Add 270 μl of sterile LB medium to 1 well in standard microtiter plate.
+
+> <a name="7.b"></a> 7.b. Add 30 μl of the bacterial culture in exponential growth into a microtiter well to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium to ensure a homogeneous solution.
+
+> <a name="7.c"></a> 7.c. Add 9.9 ml of sterile LB medium to a 15 ml falcon tube.
+
+> <a name="7.d"></a> 7.d. Add 100 μl of the 10<sup>-1</sup> concentrated culture into the falcon tube to create a to create a 10<sup>-3</sup> concentrated culture. Mix by vortexing. 
+
+> <a name="7.e"></a> 7.e. Add 9 ml of sterile LB medium to a 15 ml falcon tube.
+
+> <a name="7.d"></a> 7.d. Add 1 ml of the 10<sup>-3</sup> concentrated culture into the falcon tube to create a to create a 10<sup>-4</sup> concentrated culture. Mix by vortexing. 
 
 <a name="8"></a> 8. Mix a portion of corresponding donor and recipient dilution from [Step 7](#7) to create the mating cultures.
+
+> <a name="8.a"></a> 8.a. Mix 5 ml of the 10<sup>-3</sup> concentrated donor culture with 5 ml of 10<sup>-3</sup> concentrated recipient culture.
+
+> <a name="8.b"></a> 8.b. Repeat [Step 8.a](#8.a) with the 10<sup>-4</sup> concentrated cultures.
 
 <a name="9"></a> 9. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding columns in a deep-well microtiter plate. <br /> _Note: One deep well microtiter plate is used for each initial density tested._ <br /> _Note: Replicate mating wells are created for each density-time treatment which is a useful component of the experimental design to increase the likelihood of estimating the conjugation window._ <br /> _Note: The cultures will be diluted 1:10 with the transconjugant-selecting medium; therefore, the culture volume needs to allow for a 1:10 dilution in the deep-well microtiter plate._ 
 <p align="center">
