@@ -111,28 +111,40 @@
 
 > <a name="9.f"></a> 9.f. Repeat [Step 9.a](#9.a) - [9.b](#9.b) with the diluted transconjugant culture.
 
-<a name="10"></a> 10. At each time point,
+<a name="10"></a> 10. At each time point with each deep-well treatment plate,
 
 * <a name="10.1"></a> 10.1. Mix the donor and recipient cultures created for the mating cultures in [Step 9](#9) into the corresponding well in the deep-well microtiter plate. <br /> _Note: The mating controls are created at each time point to confirm that plasmid conjugation is not occurring after the transconjugant-selecting medium is added._
 <p align="center">
 <img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_controls.png"> 
 </p>  
 
->> NEED TO ADD STEPS HERE
+>> <a name="10.1.a"></a> 10.1.a. Add 50 μl of the donor control cultures to the corresponding mating control wells using a multi-channel pipette. 
+
+>> <a name="10.1.b"></a> 10.1.b. Add 50 μl of the recipient control cultures to the corresponding mating control wells using a multi-channel pipette. 
 
 * <a name="10.2"></a> 10.2. Add transconjugant-selecting medium to dilute all the designated cultures wells ten-fold. 
 <p align="center">
 <img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Transconjugant-selecting-medium.png"> 
 </p>  
 
->> NEED TO ADD STEPS HERE
+>> <a name="10.2.a"></a> 10.2.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
+
+>> <a name="10.2.b"></a> 10.2.b. Add 100 μl of transconjugant-selecting medium to all corresponding wells in the deep-well microtiter plate. 
 
 * <a name="10.3"></a> 10.3. Determine the culture density for the donor and the recipient cultures.
 <p align="center">
 <img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Culture_density.png"> 
 </p>  
 
->> NEED TO ADD STEPS HERE
+>> <a name="10.3.a"></a> 10.3.a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
+
+>> <a name="10.3.b"></a> 10.3.b. Add 30 ul of the corresponding mating culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
+
+>> <a name="10.3.c"></a> 10.3.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step, using fresh tips each time, until the tenfold dilution gradient is complete. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
+
+>> <a name="10.3.d"></a> 10.3.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](). Spread the dilution over the plate by shaking with beads or using a spreader. 
+
+>> <a name="10.3.e"></a> 10.3.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
 <a name="11"></a> 11. Incubate the deep-well microtiter plate until turbidity is stable. <br /> _Note: Since the transconjugants are rare, it will take longer than usual for cultures to reach turbidity. Thus, even for fast-growing bacteria, this incubation may be longer than one day._ <br /> _Note: The donor and recipient control wells should stay clear throughout the incubation. If turbidity starts to occur, antibiotics may be degrading._
 
