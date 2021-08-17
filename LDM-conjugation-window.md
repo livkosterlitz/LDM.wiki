@@ -97,7 +97,18 @@
 <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_plate_map_phase2.png"> 
 </p>  
 
-> NEED TO ADD STEPS HERE
+> **Execute all steps for both initial density treatments (10<sup>-3</sup> and 10<sup>-4</sup>). Each treatment gets a deep-well plate.**
+
+> <a name="9.a"></a> 9.a. Pour the mating culture created in [Step 8](#8) into a sterile reservoir. 
+
+> <a name="9.b"></a> 9.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map]() using a multi-channel pipette.
+
+> <a name="9.c"></a> 9.c. Repeat [Step 9.a](#9.a) - [9.b](#9.b) with the appropriate dilutions of the donor and recipient cultures.
+
+> <a name="9.d"></a> 9.d. Add 5 μl of the saturated transconjugant culture created in [Step 3](#3) to 5 ml of sterile LB medium to create the diluted transconjugant culture for a positive control.
+
+> <a name="9.e"></a> 9.e. Repeat [Step 9.a](#9.a) - [9.b](#9.b) with the diluted transconjugant culture created in [Step 9.d](#9.d).
+
 
 <a name="10"></a> 10. At each time point,
 
