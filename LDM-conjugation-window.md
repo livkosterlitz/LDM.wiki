@@ -107,7 +107,7 @@
 
 > <a name="9.d"></a> 9.d. Repeat [Step 9.a](#9.a) - [9.b](#9.b) with the appropriate dilutions of the donor and recipient cultures except add 50 μl of culture to the wells to create a final volume of 100 μl.
 
-> <a name="9.e"></a> 9.e. Add 5 μl of the saturated transconjugant culture created in [Step 3](#3) to 5 ml of sterile LB medium to create the diluted transconjugant culture for a positive control.
+> <a name="9.e"></a> 9.e. Add 5 μl of the saturated transconjugant culture created in [Step 3](#3) to 5 ml of sterile LB medium to create a positive control with the diluted transconjugant culture. <br /> _Note: This diluted transconjugant culture can be used as the positive control in all deep-well plate treatments._ 
 
 > <a name="9.f"></a> 9.f. Repeat [Step 9.a](#9.a) - [9.b](#9.b) with the diluted transconjugant culture.
 
