@@ -30,7 +30,7 @@
 
 <a name="2"></a> 2. Incubate cultures.
 
-> <a name="2.a"></a> 2.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
+> <a name="2.a"></a> 2.a. Incubate the microtiter plate for 24 hr at 37°C on a mini orbital shaker at 400rpm.
 
 **_Day 2 timing: 5 min, overnight incubation_**
 
@@ -42,7 +42,7 @@
 
 <a name="4"></a> 4. Incubate cultures.
 
-> <a name="4.a"></a> 4.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
+> <a name="4.a"></a> 4.a. Incubate the microtiter plate for 24 hr at 37°C on a mini orbital shaker at 400rpm.
 
 ***
 
@@ -64,7 +64,7 @@
 
 <a name="6"></a> 6. Incubate until the cultures are in exponential growth phase. The incubation time for each strain was determined in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme).
 
-> <a name="6.a"></a> 6.a. Incubate the deep-well microtiter plate for 4 h at 37°C on a mini orbital shaker at 400rpm.
+> <a name="6.a"></a> 6.a. Incubate the deep-well microtiter plate for 4 hr at 37°C on a mini orbital shaker at 400rpm.
 
 ### <a name="Estimate-the-conjugation-window"></a> **Estimate the conjugation window** 
 
@@ -84,7 +84,7 @@
 
 > <a name="7.e"></a> 7.e. Add 9 ml of pre-warmed sterile LB medium to a 15 ml falcon tube.
 
-> <a name="7.d"></a> 7.d. Add 1 ml of the 10<sup>-3</sup> concentrated culture into the falcon tube to create a to create a 10<sup>-4</sup> concentrated culture. Mix by vortexing. 
+> <a name="7.f"></a> 7.f. Add 1 ml of the 10<sup>-3</sup> concentrated culture into the falcon tube to create a to create a 10<sup>-4</sup> concentrated culture. Mix by vortexing. 
 
 <a name="8"></a> 8. Mix a portion of corresponding donor and recipient dilution from [Step 7](#7) to create the mating cultures.
 
@@ -148,5 +148,4 @@
 
 <a name="11"></a> 11. Incubate the deep-well microtiter plate until turbidity is stable. <br /> _Note: Since the transconjugants are rare, it will take longer than usual for cultures to reach turbidity. Thus, even for fast-growing bacteria, this incubation may be longer than one day._ <br /> _Note: The donor and recipient control wells should stay clear throughout the incubation. If turbidity starts to occur, antibiotics may be degrading._
 
-
-<a name="#"></a> #. Add analysis steps when I have time
+> <a name="11.a"></a> 11.a. Incubate the deep-well microtiter plate for 48 hr at 37°C on a mini orbital shaker at 400rpm.
