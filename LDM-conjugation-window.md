@@ -103,9 +103,9 @@
 
 > <a name="9.b"></a> 9.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Plate_map_conjugation_window.pdf) using a multi-channel pipette.
 
-> <a name="9.c"></a> 9.c. Add 50 μl of sterile LB medium to the corresponding control wells intended for the donor and recipient cultures. <br /> _Note: This addition will dilute the donor and recipient cultures the same dilution used when creating the mating cultures in [Step 8](#8)_ 
+> <a name="9.c"></a> 9.c. Add 50 μl of sterile LB medium to the corresponding control wells intended for the donor and recipient cultures. <br /> _Note: This addition will dilute the donor and recipient cultures with the same dilution used to create the mating cultures in [Step 8](#8)_ 
 
-> <a name="9.d"></a> 9.d. Repeat [Step 9.a](#9.a) - [9.b](#9.b) with the appropriate dilutions of the donor and recipient cultures except add 50 μl of culture the wells to create a final volume of 100 μl.
+> <a name="9.d"></a> 9.d. Repeat [Step 9.a](#9.a) - [9.b](#9.b) with the appropriate dilutions of the donor and recipient cultures except add 50 μl of culture to the wells to create a final volume of 100 μl.
 
 > <a name="9.e"></a> 9.e. Add 5 μl of the saturated transconjugant culture created in [Step 3](#3) to 5 ml of sterile LB medium to create the diluted transconjugant culture for a positive control.
 
