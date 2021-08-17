@@ -32,7 +32,7 @@
 
 > <a name="2.a"></a> 2.a. Incubate the microtiter plate for 24 hr at 37°C on a mini orbital shaker at 400rpm.
 
-**_Day 2 timing: 5 min, overnight incubation_**
+**_Day 2 timing: cycle between 5 min and variable incubations_**
 
 <a name="3"></a> 3. Transfer the donor, recipient, and transconjugant cultures created in [Step 1](#1) by inoculating fresh growth medium. Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid. 
 
