@@ -92,13 +92,13 @@
 
 > <a name="9.a"></a> 9a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
 
-> <a name="10.3.b"></a> 10.3.b. Add 30 ul of the corresponding mating culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
+> <a name="9.b"></a> 9.b. Add 30 ul of the corresponding mating culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
 
-> <a name="10.3.c"></a> 10.3.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
+> <a name="9.c"></a> 9.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
 
-> <a name="10.3.d"></a> 10.3.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](). Spread the dilution over the plate by shaking with beads or using a spreader. 
+> <a name="9.d"></a> 9.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](). Spread the dilution over the plate by shaking with beads or using a spreader. 
 
-> <a name="10.3.e"></a> 10.3.e. Incubate the plates overnight at 37°C to allow colonies to form. 
+> <a name="9.e"></a> 9.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
 <a name="10"></a> 10. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding wells in a deep-well microtiter plate.
 
@@ -116,12 +116,15 @@
 
 > <a name="10.f"></a> 10.f. Repeat [Step 10.a](#10.a) - [10.b](#10.b) with the diluted transconjugant culture.
 
-
 <a name="11"></a> 11. Incubate the deep-well microtiter plate for the target incubation time.
+
+> <a name="11.a"></a> 11.a. Incubate the deep-well microtiter plate for 1 hr at 37°C on a mini orbital shaker at 400rpm.
 
 <a name="12"></a> 12. Add transconjugant-selecting medium to dilute all the designated culture wells ten-fold, and incubate the microtiter plate until turbidity is stable. 
 
-<a name="13"></a> 13. Determine the final densities of the donor and recipient cultures. 
+> <a name="12.a"></a> 12.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
+
+> <a name="12.b"></a> 12.b. Add 900 μl of transconjugant-selecting medium to all corresponding wells in the deep-well microtiter plate. 
 
 ***
 
