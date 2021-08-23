@@ -72,7 +72,7 @@
 
 **_Day 3 timing continued: 30 min setup, 5 min with 1 hr incubation repeated 3 times_**
 
-<a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) using pre-warmed growth medium. <br /> _Note: Pre-warmed growth medium helps maintain the bacteria in exponential growth and limit temperature shock.
+<a name="7"></a> 7. Make a 10-fold serial dilution with the isolated bacterial cultures in exponential growth from [Step 6](#6) using pre-warmed growth medium. <br /> _Note: Pre-warmed growth medium helps maintain the bacteria in exponential growth and limit temperature shock._
 
 > **Execute all steps for both the donor (BK450) and the recipient (BK451).**
 
