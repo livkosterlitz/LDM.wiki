@@ -108,7 +108,7 @@
 
 >> <a name="7.4.a"></a> 7.4.a. Pour the mating culture created in [Step 7.2](#7.2) into a sterile reservoir. 
 
->> <a name="7.4.b"></a> 7.4.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map]() using a multi-channel pipette.
+>> <a name="7.4.b"></a> 7.4.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Plate_map_conjugation_assay.pdf) using a multi-channel pipette.
 
 >> <a name="7.4.c"></a> 7.4.c. Add 50 μl of sterile LB medium to the corresponding control wells intended for the donor and recipient cultures. <br /> _Note: This addition will dilute the donor and recipient cultures with the same dilution used to create the mating cultures in [Step 7.2](#7.2)_ 
 
@@ -132,7 +132,7 @@
 
 >> <a name="8.1.c"></a> 8.1.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
 
->> <a name="8.1.d"></a> 8.1.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plate map](). Spread the dilution over the plate by shaking with beads or using a spreader. 
+>> <a name="8.1.d"></a> 8.1.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Plate_map_conjugation_assay.pdf). Spread the dilution over the plate by shaking with beads or using a spreader. 
 
 >> <a name="8.1.e"></a> 8.1.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
