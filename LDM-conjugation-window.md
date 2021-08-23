@@ -5,7 +5,7 @@
 | :--- | :--- | 
 | Day 1-2 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 1](#1) - [4](#4))| 
 | Day 3 | [Isolate bacterial cultures in exponential growth](#Isolate-bacterial-cultures-in-exponential-growth) ([Step 5](#5) - [6](#6)) <br />  [Estimate the conjugation window](#Estimate-the-conjugation-window) ([Step 7](#7) - [11](#11))| 
-| Day 4 | | 
+| Day 4 | [Determine the conjugation window](#Determine-the-conjugation-window) ([Step 12](#12) - [14](#14))| 
 
 ## Materials
 
@@ -149,3 +149,18 @@
 <a name="11"></a> 11. Incubate the deep-well microtiter plate until turbidity is stable. <br /> _Note: Since the transconjugants are rare, it will take longer than usual for cultures to reach turbidity. Thus, even for fast-growing bacteria, this incubation may be longer than one day._ <br /> _Note: The donor and recipient control wells should stay clear throughout the incubation. If turbidity starts to occur, antibiotics may be degrading._
 
 > <a name="11.a"></a> 11.a. Incubate the deep-well microtiter plate for 48 hr at 37°C on a mini orbital shaker at 400rpm.
+
+***
+
+### <a name="Determine-the-conjugation-window"></a> **Determine the conjugation window** 
+
+** All steps below need the details **
+
+**_Day 3 timing: _**
+
+<a name="12"></a> 12. Calculate the growth rate for the donor and recipient strains during mating incubation.
+
+<a name="13"></a> 13. Determine possible conjugation windows
+
+<a name="14"></a> 14. Select a density and time combination that conforms to the modeling assumptions. 
+
