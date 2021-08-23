@@ -66,6 +66,8 @@
 
 > <a name="6.a"></a> 6.a. Incubate the deep-well microtiter plate for 4 hr at 37°C on a mini orbital shaker at 400rpm.
 
+***
+
 ### <a name="Estimate-the-conjugation-window"></a> **Estimate the conjugation window** 
 
 **_Day 3 timing continued: 30 min setup, 5 min with 1 hr incubation repeated 3 times_**
