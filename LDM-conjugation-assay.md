@@ -103,6 +103,9 @@
 >> <a name="7.3.e"></a> 7.3.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
 * <a name="7.4"></a> 7.4. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding wells in a deep-well microtiter plate.
+<p align="center">
+<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Conjugation_plate_map_phase3.png"> 
+</p>  
 
 >> **One deep-well plate equals one replicate of the conjugation assay yielding one estimate of the conjugation rate. All steps are written for one replicate of the assay. More than one replicate per day is easily done by increasing the volumes.**
 
@@ -137,12 +140,18 @@
 >> <a name="8.1.e"></a> 8.1.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
 * <a name="8.2"></a> 8.2. Mix the appropriate donor and recipient cultures into the corresponding well in the deep-well microtiter plate to create the mating control cultures. 
+<p align="center">
+<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Mating_controls_phase3.png"> 
+</p>  
 
 >> <a name="8.2.a"></a> 8.2.a. Add 50 μl of the donor control cultures to the corresponding mating control wells using a multi-channel pipette.
 
 >> <a name="8.2.b"></a> 8.2.b. Add 50 μl of the recipient control cultures to the corresponding mating control wells using a multi-channel pipette.
 
 * <a name="8.3"></a> 8.3. Add transconjugant-selecting medium to dilute all the designated culture wells ten-fold to stop the conjugation assay. 
+<p align="center">
+<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Conjugation_plate_transconjugant_media.png"> 
+</p>  
 
 >> <a name="8.3.a"></a> 8.3.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
 
