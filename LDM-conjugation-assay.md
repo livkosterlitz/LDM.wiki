@@ -17,7 +17,7 @@
 
 **_Day 1 timing: 5 min, overnight incubation_**
 
-<a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red), recipients (blue), and transconjugants (purple, isolated in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme)). Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
+<a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red), recipients (blue), and transconjugants (purple, isolated in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme). Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
 <p align="center">
 <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_overnight/Images/Plate_generic_overnight_map.png"> 
 </p>  
@@ -72,59 +72,81 @@
 
 **_Day 3 timing continued: 20 min, variable incubation_**
 
-<a name="7"></a> 7. Dilute the donor and recipient cultures in exponential growth from [Step 6](#6) using pre-warmed growth medium to the target initial densities.
+<a name="7"></a> 7. Initiate the conjugation assay.
 
-> **Execute all steps for both the donor (BK450) and the recipient (BK451).**
+* <a name="7.1"></a> 7.1. Dilute the donor and recipient cultures in exponential growth from [Step 6](#6) using pre-warmed growth medium to the target initial densities.
 
-> <a name="7.a"></a> 7.a. Add 270 μl of pre-warmed sterile LB medium to 1 well in standard microtiter plate.
+>> **Execute all steps for both the donor (BK450) and the recipient (BK451).**
 
-> <a name="7.b"></a> 7.b. Add 30 μl of the bacterial culture in exponential growth into a microtiter well to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium to ensure a homogeneous solution.
+>> <a name="7.1.a"></a> 7.1.a. Add 270 μl of pre-warmed sterile LB medium to 1 well in standard microtiter plate.
 
-> <a name="7.c"></a> 7.c. Add 9.9 ml of pre-warmed sterile LB medium to a 15 ml falcon tube.
+>> <a name="7.1.b"></a> 7.1.b. Add 30 μl of the bacterial culture in exponential growth into a microtiter well to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium to ensure a homogeneous solution.
 
-> <a name="7.d"></a> 7.d. Add 100 μl of the 10<sup>-1</sup> concentrated culture into the falcon tube to create a 10<sup>-3</sup> concentrated culture. Mix by vortexing. 
+>> <a name="7.1.c"></a> 7.1.c. Add 9.9 ml of pre-warmed sterile LB medium to a 15 ml falcon tube.
 
-<a name="8"></a> 8. Mix a portion of the diluted donor and recipient cultures to create the mating culture.
+>> <a name="7.1.d"></a> 7.1.d. Add 100 μl of the 10<sup>-1</sup> concentrated culture into the falcon tube to create a 10<sup>-3</sup> concentrated culture. Mix by vortexing. 
 
-> <a name="8.a"></a> 8.a. Mix 5 ml of the 10<sup>-3</sup> concentrated donor culture with 5 ml of 10<sup>-3</sup> concentrated recipient culture.
+* <a name="7.2"></a> 7.2. Mix a portion of the diluted donor and recipient cultures to create the mating culture.
 
-<a name="9"></a> 9. Determine the initial densities of the donor and recipient cultures from the mating culture created in [Step #8](#8). For controls, plate the donor and recipient cultures created in [Step #7](#7) to validate agar plate selection. 
+>> <a name="7.2.a"></a> 7.2.a. Mix 5 ml of the 10<sup>-3</sup> concentrated donor culture with 5 ml of 10<sup>-3</sup> concentrated recipient culture.
 
-> <a name="9.a"></a> 9a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
+* <a name="7.3"></a> 7.3. Determine the initial densities of the donor and recipient cultures from the mating culture created in [Step 7.2](#7.2). For controls, plate the donor and recipient cultures created in [Step 7.1](#7.1) to validate agar plate selection. 
 
-> <a name="9.b"></a> 9.b. Add 30 ul of the corresponding mating culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
+>> <a name="7.3.a"></a> 7.3a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
 
-> <a name="9.c"></a> 9.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
+>> <a name="7.3.b"></a> 7.3.b. Add 30 ul of the corresponding mating culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
 
-> <a name="9.d"></a> 9.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](). Spread the dilution over the plate by shaking with beads or using a spreader. 
+>> <a name="7.3.c"></a> 7.3.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
 
-> <a name="9.e"></a> 9.e. Incubate the plates overnight at 37°C to allow colonies to form. 
+>> <a name="7.3.d"></a> 7.3.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Density_plating.pdf). Spread the dilution over the plate by shaking with beads or using a spreader. 
 
-<a name="10"></a> 10. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding wells in a deep-well microtiter plate.
+>> <a name="7.3.e"></a> 7.3.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
-> **One deep-well plate equals one replicate of the conjugation assay yielding one estimate of the conjugation rate. All steps are written for one replicate of the assay. More than one replicate per day is easily done by increasing the volumes.**
+* <a name="7.4"></a> 7.4. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding wells in a deep-well microtiter plate.
 
-> <a name="10.a"></a> 10.a. Pour the mating culture created in [Step 8](#8) into a sterile reservoir. 
+>> **One deep-well plate equals one replicate of the conjugation assay yielding one estimate of the conjugation rate. All steps are written for one replicate of the assay. More than one replicate per day is easily done by increasing the volumes.**
 
-> <a name="10.b"></a> 10.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map]() using a multi-channel pipette.
+>> <a name="7.4.a"></a> 7.4.a. Pour the mating culture created in [Step 7.2](#7.2) into a sterile reservoir. 
 
-> <a name="10.c"></a> 10.c. Add 50 μl of sterile LB medium to the corresponding control wells intended for the donor and recipient cultures. <br /> _Note: This addition will dilute the donor and recipient cultures with the same dilution used to create the mating cultures in [Step 8](#8)_ 
+>> <a name="7.4.b"></a> 7.4.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map]() using a multi-channel pipette.
 
-> <a name="10.d"></a> 10.d. Repeat [Step 10.a](#10.a) - [10.b](#10.b) with the diluted donor and recipient cultures created in [Step 7](#7) except add 50 μl of culture to the wells to create a final volume of 100 μl.
+>> <a name="7.4.c"></a> 7.4.c. Add 50 μl of sterile LB medium to the corresponding control wells intended for the donor and recipient cultures. <br /> _Note: This addition will dilute the donor and recipient cultures with the same dilution used to create the mating cultures in [Step 7.2](#7.2)_ 
 
-> <a name="10.e"></a> 10.e. Add 5 μl of the saturated transconjugant culture created in [Step 3](#3) to 5 ml of sterile LB medium to create a positive control with the diluted transconjugant culture. <br /> _Note: This diluted transconjugant culture can be used as the positive control in all deep-well plate treatments._ 
+>> <a name="7.4.d"></a> 7.4.d. Repeat [Step 7.4.a](#7.4.a) - [7.4.b](#7.4.b) with the diluted donor and recipient cultures created in [Step 7.1](#7.1) except add 50 μl of culture to the wells to create a final volume of 100 μl.
 
-> <a name="10.f"></a> 10.f. Repeat [Step 10.a](#10.a) - [10.b](#10.b) with the diluted transconjugant culture.
+>> <a name="7.4.e"></a> 7.4.e. Add 5 μl of the saturated transconjugant culture created in [Step 3](#3) to 5 ml of sterile LB medium to create a positive control with the diluted transconjugant culture. <br /> _Note: This diluted transconjugant culture can be used as the positive control in all deep-well plate treatments._ 
 
-<a name="11"></a> 11. Incubate the deep-well microtiter plate for the target incubation time.
+>> <a name="7.4.f"></a> 7.4.f. Repeat [Step 7.4.a](#7.4.a) - [7.4.b](#7.4.b) with the diluted transconjugant culture.
 
-> <a name="11.a"></a> 11.a. Incubate the deep-well microtiter plate for 1 hr at 37°C on a mini orbital shaker at 400rpm.
+* <a name="7.5"></a> 7.5. Incubate the deep-well microtiter plate for the target incubation time.
 
-<a name="12"></a> 12. Add transconjugant-selecting medium to dilute all the designated culture wells ten-fold, and incubate the microtiter plate until turbidity is stable. 
+>> <a name="7.5.a"></a> 7.5.a. Incubate the deep-well microtiter plate for 1 hr at 37°C on a mini orbital shaker at 400rpm.
 
-> <a name="12.a"></a> 12.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
+<a name="8"></a> 8. Stop the conjugation assay.
 
-> <a name="12.b"></a> 12.b. Add 900 μl of transconjugant-selecting medium to all corresponding wells in the deep-well microtiter plate. 
+* <a name="8.1"></a> 8.1. Determine the final densities of the donor and recipient cultures from the designated mating culture wells in the deep-well microtiter plate. 
+
+>> <a name="8.1.a"></a> 8.1.a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
+
+>> <a name="8.1.b"></a> 8.1.b. Add 30 ul from the corresponding mating culture according to the [plating scheme](https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Density_plating.pdf) into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
+
+>> <a name="8.1.c"></a> 8.1.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
+
+>> <a name="8.1.d"></a> 8.1.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plate map](). Spread the dilution over the plate by shaking with beads or using a spreader. 
+
+>> <a name="8.1.e"></a> 8.1.e. Incubate the plates overnight at 37°C to allow colonies to form. 
+
+* <a name="8.2"></a> 8.2. Mating controls.....
+
+* <a name="8.3"></a> 8.3. Add transconjugant-selecting medium to dilute all the designated culture wells ten-fold to stop the conjugation assay. 
+
+>> <a name="8.3.a"></a> 8.3.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
+
+>> <a name="8.3.b"></a> 8.3.b. Add 900 μl of transconjugant-selecting medium to all corresponding wells in the deep-well microtiter plate. 
+
+* <a name="8.4"></a> 8.4. Incubate the deep-well microtiter plate until turbidity is stable.
+
+>> <a name="8.4.a"></a> 8.4.a. Incubate the deep-well microtiter plate for 48 hr at 37°C on a mini orbital shaker at 400rpm
 
 ***
 
