@@ -88,7 +88,7 @@
 
 > <a name="8.a"></a> 8.a. Mix 5 ml of the 10<sup>-3</sup> concentrated donor culture with 5 ml of 10<sup>-3</sup> concentrated recipient culture.
 
-<a name="9"></a> 9. Determine the initial densities of the donor and recipient cultures.
+<a name="9"></a> 9. Determine the initial densities of the donor and recipient cultures from the mating culture created in [Step #8](#8). For controls, plate the donor and recipient cultures created in [Step #7](#7) to validate agar plate selection. 
 
 > <a name="9.a"></a> 9a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
 
@@ -101,6 +101,21 @@
 > <a name="10.3.e"></a> 10.3.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
 <a name="10"></a> 10. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding wells in a deep-well microtiter plate.
+
+> **One deep-well plate equals one replicate of the conjugation assay yielding one estimate of the conjugation rate.**
+
+> <a name="10.a"></a> 10.a. Pour the mating culture created in [Step 8](#8) into a sterile reservoir. 
+
+> <a name="10.b"></a> 10.b. Add 100 μl of the mating culture to the corresponding wells in a deep-well plate according to the [plate map]() using a multi-channel pipette.
+
+> <a name="10.c"></a> 10.c. Add 50 μl of sterile LB medium to the corresponding control wells intended for the donor and recipient cultures. <br /> _Note: This addition will dilute the donor and recipient cultures with the same dilution used to create the mating cultures in [Step 8](#8)_ 
+
+> <a name="10.d"></a> 10.d. Repeat [Step 10.a](#10.a) - [10.b](#10.b) with the diluted donor and recipient cultures created in [Step 7](#7) except add 50 μl of culture to the wells to create a final volume of 100 μl.
+
+> <a name="10.e"></a> 10.e. Add 5 μl of the saturated transconjugant culture created in [Step 3](#3) to 5 ml of sterile LB medium to create a positive control with the diluted transconjugant culture. <br /> _Note: This diluted transconjugant culture can be used as the positive control in all deep-well plate treatments._ 
+
+> <a name="10.f"></a> 10.f. Repeat [Step 10.a](#10.a) - [10.b](#10.b) with the diluted transconjugant culture.
+
 
 <a name="11"></a> 11. Incubate the deep-well microtiter plate for the target incubation time.
 
