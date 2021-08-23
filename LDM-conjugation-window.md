@@ -131,7 +131,7 @@
 
 >> <a name="10.2.a"></a> 10.2.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
 
->> <a name="10.2.b"></a> 10.2.b. Add 100 μl of transconjugant-selecting medium to all corresponding wells in the deep-well microtiter plate. 
+>> <a name="10.2.b"></a> 10.2.b. Add 900 μl of transconjugant-selecting medium to all corresponding wells in the deep-well microtiter plate. 
 
 * <a name="10.3"></a> 10.3. Determine the culture density for the donor and the recipient cultures.
 <p align="center">
