@@ -102,7 +102,7 @@
 
 <a name="10"></a> 10. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding wells in a deep-well microtiter plate.
 
-> **One deep-well plate equals one replicate of the conjugation assay yielding one estimate of the conjugation rate.**
+> **One deep-well plate equals one replicate of the conjugation assay yielding one estimate of the conjugation rate. All steps are written for one replicate of the assay. More than one replicate per day is easily done by increasing the volumes.**
 
 > <a name="10.a"></a> 10.a. Pour the mating culture created in [Step 8](#8) into a sterile reservoir. 
 
