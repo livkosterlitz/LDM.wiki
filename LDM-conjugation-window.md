@@ -156,7 +156,7 @@
 
 ** All steps below need the details **
 
-**_Day 3 timing: _**
+**_Day 4 timing: _**
 
 <a name="12"></a> 12. Calculate the growth rate for the donor and recipient strains during mating incubation.
 
