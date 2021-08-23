@@ -136,7 +136,11 @@
 
 >> <a name="8.1.e"></a> 8.1.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
-* <a name="8.2"></a> 8.2. Mating controls.....
+* <a name="8.2"></a> 8.2. Mix the appropriate donor and recipient cultures into the corresponding well in the deep-well microtiter plate to create the mating control cultures. 
+
+>> <a name="8.2.a"></a> 8.2.a. Add 50 μl of the donor control cultures to the corresponding mating control wells using a multi-channel pipette.
+
+>> <a name="8.2.b"></a> 8.2.b. Add 50 μl of the recipient control cultures to the corresponding mating control wells using a multi-channel pipette.
 
 * <a name="8.3"></a> 8.3. Add transconjugant-selecting medium to dilute all the designated culture wells ten-fold to stop the conjugation assay. 
 
