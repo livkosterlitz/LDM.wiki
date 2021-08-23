@@ -74,9 +74,31 @@
 
 <a name="7"></a> 7. Dilute the donor and recipient cultures in exponential growth from [Step 6](#6) using pre-warmed growth medium to the target initial densities.
 
+> **Execute all steps for both the donor (BK450) and the recipient (BK451).**
+
+> <a name="7.a"></a> 7.a. Add 270 μl of pre-warmed sterile LB medium to 1 well in standard microtiter plate.
+
+> <a name="7.b"></a> 7.b. Add 30 μl of the bacterial culture in exponential growth into a microtiter well to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile LB medium to ensure a homogeneous solution.
+
+> <a name="7.c"></a> 7.c. Add 9.9 ml of pre-warmed sterile LB medium to a 15 ml falcon tube.
+
+> <a name="7.d"></a> 7.d. Add 100 μl of the 10<sup>-1</sup> concentrated culture into the falcon tube to create a 10<sup>-3</sup> concentrated culture. Mix by vortexing. 
+
 <a name="8"></a> 8. Mix a portion of the diluted donor and recipient cultures to create the mating culture.
 
+> <a name="8.a"></a> 8.a. Mix 5 ml of the 10<sup>-3</sup> concentrated donor culture with 5 ml of 10<sup>-3</sup> concentrated recipient culture.
+
 <a name="9"></a> 9. Determine the initial densities of the donor and recipient cultures.
+
+> <a name="9.a"></a> 9a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
+
+> <a name="10.3.b"></a> 10.3.b. Add 30 ul of the corresponding mating culture into the first well in the corresponding column to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline to ensure a homogeneous solution. 
+
+> <a name="10.3.c"></a> 10.3.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
+
+> <a name="10.3.d"></a> 10.3.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](). Spread the dilution over the plate by shaking with beads or using a spreader. 
+
+> <a name="10.3.e"></a> 10.3.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
 <a name="10"></a> 10. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding wells in a deep-well microtiter plate.
 
