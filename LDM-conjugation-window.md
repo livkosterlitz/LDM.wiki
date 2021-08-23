@@ -82,7 +82,7 @@
 
 > <a name="7.c"></a> 7.c. Add 9.9 ml of pre-warmed sterile LB medium to a 15 ml falcon tube.
 
-> <a name="7.d"></a> 7.d. Add 100 μl of the 10<sup>-1</sup> concentrated culture into the falcon tube to create a to create a 10<sup>-3</sup> concentrated culture. Mix by vortexing. 
+> <a name="7.d"></a> 7.d. Add 100 μl of the 10<sup>-1</sup> concentrated culture into the falcon tube to create a 10<sup>-3</sup> concentrated culture. Mix by vortexing. 
 
 > <a name="7.e"></a> 7.e. Add 9 ml of pre-warmed sterile LB medium to a 15 ml falcon tube.
 
