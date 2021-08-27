@@ -8,4 +8,3 @@
 
 **Part 3**
  - [Executing the LDM conjugation assay](LDM-conjugation-assay)
-    - [Holder](LDM-conjugation-assay#holder)
