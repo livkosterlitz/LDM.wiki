@@ -6,7 +6,7 @@
 | Day 1-2 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
 | Day 3 | [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 6](#6)) <br /> [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 7](#7))| 
 | Day 4 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Isolate the transconjugant](#Isolate-the-transconjugant) ([Step 9](#9)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 10](#10))| 
-| Day 5-6 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 11](#11) - [15](#15))| 
+| Day 5-6 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 11](#11) - [14](#14))| 
 
 
 ## Materials
