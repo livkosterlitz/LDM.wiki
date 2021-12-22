@@ -5,7 +5,9 @@
 | :--- | :--- | 
 | Day 1-2 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 1](#1) - [5](#5))| 
 | Day 3 | [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 6](#6)) <br /> [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 7](#7))| 
-| Day 4 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 9](#9))| 
+| Day 4 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Isolate the transconjugant](#Isolate-the-transconjugant) ([Step 9](#9)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 10](#10))| 
+| Day 5-6 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 11](#11) - [15](#15))| 
+
 
 ## Materials
 
@@ -157,18 +159,72 @@
 
 ***
 
+### <a name="Isolate-the-transconjugant"></a> **Isolate the transconjugant** 
+
+**_Day 4 timing continued: 30 min_**
+
+<a name="9"></a> 9. Isolate a transconjugant clone from the analyzed MIC plate [Step 8](#8) using a turbid mating culture well with an antibiotic concentration that is above the MIC of donors and recipients. <br /> _Note: Since this well is above the MIC of donors and recipients, it will be dominated by transconjugants and therefore easy to isolate by dilution plating onto transconjugant-selecting medium._
+
+> <a name="9.a"></a> 9.a. Add 270 ul of sterile saline to designated wells in a standard microtiter plate. One row of dilutions is needed to isolate a transconjugant. 
+
+> <a name="9.b"></a> 9.b. Add 30 ul of saturated culture from an appropriate turbid mating culture into the first well in the dilution series to create a 10<sup>-1</sup> concentrated culture by mixing extensively with the 270 ul of sterile saline to ensure a homogeneous solution. 
+
+> <a name="9.c"></a> 9.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. Repeat this step, using fresh tips each time, until the tenfold dilution gradient is complete. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
+
+> <a name="9.d"></a> 9.d. Plate an appropriate dilution by dispersing 100 μl of the dilution onto transconjugant-selecting agar growth plates. Spread the dilution over the plate by shaking with beads or using a spreader. 
+
+> <a name="9.e"></a> 9.e. Incubate the plates overnight at 37°C to allow colonies to form. 
+
+***
+
 ### <a name="Analyze-bacterial-growth-curves"></a> **Analyze bacterial growth curves** 
 
 **_Day 4 timing continued: 2 h_**
 
-<a name="9"></a> 9. Calculate the length of the lag phase for the donor and the recipient strains.
+<a name="10"></a> 10. Calculate the length of the lag phase for the donor and the recipient strains.
 
-> <a name="9.a"></a> 9.a. Count and [record](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Example_data/recorded_density_plating.pdf) the colony number and its corresponding dilution. 
+> <a name="10.a"></a> 10.a. Count and [record](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Example_data/recorded_density_plating.pdf) the colony number and its corresponding dilution. 
 
-> <a name="9.b"></a> 9.b. Calculate cell density (CFUs per ml) taking into account the dilution factor and the plating volume.
+> <a name="10.b"></a> 10.b. Calculate cell density (CFUs per ml) taking into account the dilution factor and the plating volume.
 
-> <a name="9.c"></a> 9.c. [Analyze](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis.R) cell density to calculate growth rate and to [plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density and growth rate overtime to determine the lag and exponential phase timing. 
+> <a name="10.c"></a> 10.c. [Analyze](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis.R) cell density to calculate growth rate and to [plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density and growth rate overtime to determine the lag and exponential phase timing. 
 
 <p align="center">
   <img width="800" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.png">
 </p>  
+
+***
+
+### <a name="Prepare-bacterial-cultures"></a> **Prepare bacterial cultures** 
+
+**_Day 5 timing: 5 min, overnight incubation_**
+
+<a name="11"></a> 11. Start overnight cultures of the donors, recipients, and transconjugants. Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
+
+>>> Make an image for this plate map
+
+> <a name="11.1"></a> 11.1. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](). Supplement the donor and transconjugant culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
+
+> <a name="11.2"></a> 11.2. Inoculate the donor (BK450) and the recipient (BK451) into the appropriate wells from each freezer stock using a sterile pipette tip.
+
+> <a name="11.3"></a> 11.3. Inoculate the transconjugant into the appropriate well using either a colony from the transconjugant-selecting plate created in [Step 9](#9) or from a freezer stock (BK452) using a sterile pipette tip.
+
+<a name="12"></a> 12. Incubate cultures.
+
+> <a name="12.a"></a> 12.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
+
+**_Day 6 timing: 5 min, overnight incubation_**
+
+<a name="13"></a> 13. Transfer the donor, recipient, and transconjugant cultures created in [Step 11](#11) by inoculating fresh growth medium. Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid. 
+
+>>> Make an image for this plate map
+
+> <a name="13.a"></a> 13.a. Add 247.5 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](). Supplement the donor and transconjugant culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
+
+> <a name="13.b"></a> 13.b. Transfer 2.5 μl (1:100 dilution) from the overnight donor, recipient, and transconjugant cultures separately into the appropriate wells. 
+  
+<a name="14"></a> 14. Incubate cultures.
+
+> <a name="14.a"></a> 14.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
+
+***
