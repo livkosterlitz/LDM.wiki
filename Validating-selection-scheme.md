@@ -7,6 +7,8 @@
 | Day 3 | [Collect bacterial growth curves](#Collect-bacterial-growth-curves) ([Step 6](#6)) <br /> [Estimate minimum inhibitory concentration](#Estimate-MIC) ([Step 7](#7))| 
 | Day 4 | [Determine MIC](#Determine-MIC) ([Step 8](#8)) <br /> [Isolate the transconjugant](#Isolate-the-transconjugant) ([Step 9](#9)) <br /> [Analyze bacterial growth curves](#Analyze-bacterial-growth-curves) ([Step 10](#10))| 
 | Day 5-6 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 11](#11) - [14](#14))| 
+| Day 7 | [Seeding experiment in transconjugant-selecting medium](#Seeding-experiment) ([Step 15](#15) - [18](#18)) | 
+| Day 8-12 | [Calculating the transconjugant establishment probability](#Establishment-probability) ([Step 19](#19)) | 
 
 
 ## Materials
@@ -228,3 +230,54 @@
 > <a name="14.a"></a> 14.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
 
 ***
+
+### <a name="Seeding-experiment"></a> **Seeding experiment in transconjugant-selecting medium** 
+
+**_Day 7 timing: 120 min, overnight incubation_**
+
+<a name="15"></a> 15. Prepare the control deep-well plate containing no transconjugant-selecting medium.
+
+> <a name="15.a"></a> 15.a. Add 950 ul of growth medium to all wells in the deep-well microtiter plate.
+
+<a name="16"></a> 16. Prepare the two experimental deep-well plates containing transconjugant-selecting medium. <br /> _Note: One plate will contain only the seeded transconjugants and the other will be supplemented with donors and recipients to more closely capitulate the end of the mating assay when the transconjugant-selecting medium is added during the LDM conjugation assay. If more than one transconjugant seeding density will be screened, scale the volumes and the number of deep-well plates appropriately._
+
+* <a name="16.1"></a> 16.1 Add the transconjugant-selecting medium to both experimental plates. 
+
+>> <a name="16.1.a"></a> 16.1.a. Prepare 200 ml of the transconjugant-selecting medium at the target concentration. 
+
+>> <a name="16.1.b"></a> 16.1.b. Add 900 ul of transconjugant-selecting medium to all wells in both deep-well plates.  
+
+* <a name="16.2"></a> 16.2. Add diluted donor and recipients cultures to the appropriate experimental plates.
+
+>> <a name="16.2.a"></a> 16.2.a. Create 2.5 ml of diluted culture for both the donors and recipients to fill the appropriate deep-well plate.
+
+>> <a name="16.2.b"></a> 16.2.b. Add 25 ul of diluted donor to each well in the appropriate deep-well plate. Repeat this step with the diluted recipient. 
+
+>> <a name="16.2.c"></a> 16.2.c. Add 50 ul of growth medium to the other experimental deep-well plate not supplemented with donor and recipient cultures to obtain a final volume of 950ul per well. 
+
+<a name="17"></a> 17. Seed all deep-well plates with diluted transconjugants. 
+
+> <a name="17.a"></a> 17.a Dilute transconjugant culture using a high-dilution factor. <br /> _Note: 100 ml of diluted transconjugant culture is needed for each deep-well plate tested. This will be a 300 ml minimum._
+
+> <a name="17.b"></a> 17.b Add 100 ul of diluted transconjugant culture to each well in the corresponding deep-well microtiter plate._
+
+<a name="18"></a> 18. Incubate the seeded deep-well plates. 
+
+> <a name="18.a"></a> 18.a Incubate the deep-well plates for 5 days (or until stabilized growth) at 37°C on a mini orbital shaker at 400rpm._
+
+### <a name="Establishment-probability"></a> **Calculating the transconjugant establishment probability** 
+
+**_Day 8-12 timing: 30 min, continued incubation_**
+
+<a name="19"></a> 19. Calculate the transconjugant establishment probability for the transconjugant-selecting medium conditions.
+
+> <a name="19.a"></a> 19.a Record the turbidity information of each deep-well plate every day for 5 days._
+
+> <a name="19.b"></a> 19.b Calculate the establishment probability._
+
+
+
+
+
+
+
