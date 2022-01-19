@@ -36,7 +36,7 @@ The goal here is to establish the basic parameters and growth characteristics of
 
  - [Validating selection scheme](Validating-selection-scheme)
 
-
+[Page Name](Validating-selection-scheme/7)
 
 ******* where is that one page with the extremely detailed version of the protocol outline? I would love to reference steps there, but I think for simplicity's sake we should really focus on having one outline and not multiple to reference *********
 
