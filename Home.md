@@ -13,7 +13,7 @@ To implement lab-gathered data in solving this equation, we rearrange it to the 
 
 
 
-The various phases of the protocol are designed to not only solve for the individual variables of the lab-defined equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). 
+The various phases of the protocol are designed to not only solve for the individual variables of the lab-defined equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). We offer the following structure to solve for the variables of the above equations:
 
 ### Phase I: Validating Selection Scheme
 The goal here is to establish the basic parameters and growth characteristics of the individual strains of interest int he context of the growth conditions and mediums that will be used throughout. Selection of appropriate growth media, inhibitory media, incubation period, and initial densities is vital for accurately characterizing growth rates and planning future aspects of the experiment.
