@@ -1,6 +1,6 @@
 ## Welcome to the LDMprotocol Wiki!
 
-The LDM Protocol derives its structure from the findings of the Luria-Delbrück fluctuation experiment, which showed that a mutation event which produced a mutant cell type was a stochastic process. Similarly, the method outlined in the LDM Protocol applies these dynamics to a conjugation event producing a transconjugant cell type -- A derivation from previous and current attempts to describe transconjugant dynamics as a deterministic process. 
+The LDM Protocol derived its structure from the findings of the Luria-Delbrück fluctuation experiment, which showed that a mutation event producing mutant cells is a stochastic process. Similarly, the method outlined in the LDM Protocol applies these dynamics to a conjugation event producing a transconjugant cell type -- this is different from previous approaches to describe transconjugant dynamics as a deterministic process. 
 
 We provide the following equations for conjugation rate:
 
