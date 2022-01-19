@@ -2,14 +2,16 @@
 
 The LDM Protocol derives its structure from the findings of the Luria-Delbrück fluctuation experiment, which showed that a mutation event which produced a mutant cell type was a stochastic process. Similarly, the method outlined in the LDM Protocol applies these dynamics to a conjugation event producing a transconjugant cell type -- A derivation from previous and current attempts to describe transconjugant dynamics as a deterministic process. 
 
-We provide the following equations for both aforementioned rates:
+We provide the following equations for conjugation rate:
 
-> Donor Conjugation Rate (Paper):
+> Donor Conjugation Rate (Paper):     <img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Original%20LDM%20Equation.png" width="300">
 
 
 To implement lab-gathered data in solving this equation, we rearrange it to the following: 
 
-> Donor Conjugation Rate (Lab): 
+> Donor Conjugation Rate (Lab):        <img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Lab%20Version%20LDM%20Equation.png" width="300">
+
+
 
 The various phases of the protocol are designed to not only solve for the individual variables of the lab-defined equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). 
 
@@ -40,3 +42,4 @@ The goal here is to establish the basic parameters and growth characteristics of
 
 (One idea I have is to create a place for justifications of steps/design of the protocol. Like a summary of steps and then a short blurb about the significance of each part as a whole. And what variables they provide in the overall equations)
 ****** also: make sure to link citations to claims like the Luria Delbruck findings
+****** also: make sure to "center" equations with descriptions next to them (can't figure out how to do this)
