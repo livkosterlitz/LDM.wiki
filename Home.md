@@ -4,8 +4,9 @@ The LDM Protocol derived its structure from the findings of the Luria-Delbrück 
 
 We provide the following equations for conjugation rate:
 
-> Donor Conjugation Rate (Paper):     <img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Original%20LDM%20Equation.png" width="300">
-
+> Donor Conjugation Rate (Paper):   
+>
+> <img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Original%20LDM%20Equation.png" width="300">
 
 To implement lab-gathered data in solving this equation, we rearrange it to the following: 
 
