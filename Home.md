@@ -34,9 +34,8 @@ The goal here is to establish the basic parameters and growth characteristics of
 3. 
 
 
- - [Validating selection scheme](Validating-selection-scheme)
+ - [Validating selection scheme](Validating-selection-scheme#7)
 
-[Page Name](Prepare-bacterial-cultures)
 
 ******* where is that one page with the extremely detailed version of the protocol outline? I would love to reference steps there, but I think for simplicity's sake we should really focus on having one outline and not multiple to reference *********
 
