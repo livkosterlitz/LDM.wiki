@@ -34,7 +34,7 @@ The goal here is to establish the basic parameters and growth characteristics of
 3. 
 
 
-
+ - [Validating selection scheme](Validating-selection-scheme)
 
 
 
