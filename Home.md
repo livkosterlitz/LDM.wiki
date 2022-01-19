@@ -13,8 +13,11 @@ To implement lab-gathered data in solving this equation, we rearrange it to the 
 
 The various phases of the protocol are designed to not only solve for the individual variables of the lab-defined equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). 
 
-### Phase I: 
-1. 
+### Phase I: Validating Selection Scheme
+The goal here is to establish the basic parameters and growth characteristics of the individual strains of interest int he context of the growth conditions and mediums that will be used throughout. Selection of appropriate growth media, inhibitory media, incubation period, and initial densities is vital for accurately characterizing growth rates and planning future aspects of the experiment.
+1. (ex) Characterizing Controls (D, R, T)
+> * D0, R0, T0 : given by < establishing strain initial densities > (linked to specific step in protocol)
+> * t ̃ : given by < estimating conjugation window >
 2.
 3.
 
@@ -24,14 +27,16 @@ The various phases of the protocol are designed to not only solve for the indivi
 3.
 
 ### Phase III: 
+1. 
+2.
+3. 
 
 
 
 
 
 
-
-
+******* where is that one page with the extremely detailed version of the protocol outline? I would love to reference steps there, but I think for simplicity's sake we should really focus on having one outline and not multiple to reference *********
 
 (One idea I have is to create a place for justifications of steps/design of the protocol. Like a summary of steps and then a short blurb about the significance of each part as a whole. And what variables they provide in the overall equations)
 ****** also: make sure to link citations to claims like the Luria Delbruck findings
