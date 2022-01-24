@@ -2,26 +2,20 @@
 
 The LDM Protocol derived its structure from the findings of the Luria-Delbrück fluctuation experiment[<sup>*</sup>](http://dx.doi.org/10.1093/genetics/28.6.491), which showed that a mutation event producing mutant cells is a stochastic process. Similarly, the method outlined in the LDM Protocol applies these dynamics to a conjugation event producing a transconjugant cell type -- this is different from previous approaches to describe transconjugant dynamics as a deterministic process. 
 
-We provide the following equations for conjugation rate:
+We provide the following equation for conjugation rate as determined through lab-gathered data:
 
-> Donor Conjugation Rate (Paper):   
+> LDM Donor Conjugation Rate:        
+<img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Lab%20Version%20LDM%20Equation.png" width="300">
+
+
 >
-> <img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Original%20LDM%20Equation.png" width="300">
-
-To implement lab-gathered data in solving this equation, we rearrange it to the following: 
-
-> Donor Conjugation Rate (Lab):        <img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Lab%20Version%20LDM%20Equation.png" width="300">
-
-
-
-The various phases of the protocol are designed to not only solve for the individual variables of the lab-defined equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). We offer the following structure to solve for the variables of the above equations:
+The various phases of the protocol are designed to not only gather estimates of individual parameters in the above equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). We offer the following sequential framework to gather estimates of the equation components:
 
 ### Phase I: Validating Selection Scheme
 The goal here is to establish the basic parameters and growth characteristics of the individual strains of interest int he context of the growth conditions and mediums that will be used throughout. Selection of appropriate growth media, inhibitory media, incubation period, and initial densities is vital for accurately characterizing growth rates and planning future aspects of the experiment.
-1. (ex) Characterizing Controls (D, R, T)
-> * D0, R0, T0 : given by < establishing strain initial densities > (linked to specific step in protocol)
-> * t ̃ : given by < estimating conjugation window >
-2.
+1. Collecting Bacterial Growth Curves
+> The LDM 
+2. MIC Assays for Characterizing Strains
 3.
 
 ### Phase II:
