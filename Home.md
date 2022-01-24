@@ -17,6 +17,8 @@ The goal here is to establish the basic parameters and growth characteristics of
 > Ensures that you are able to isolate your strain of interest while it undergoes exponential growth, which is the only time in the growth cycle where a cell can perform conjugation. Collecting these preliminary data also allows for the selection of a time in which a bacterial isolate will be in the exponential growth phase and maintain the same growth rate throughout the experimental assay. 
 >> Yields the estimation for: **ψ** (as part of the calculation for density at a given time D<sub>t</sub> , R<sub>t</sub>, or T<sub>t</sub>)
 2. MIC Assays for Characterizing Strains
+> Allows for the purposeful selection of antibiotic concentrations that enable an environment that is simultaneously selecting for transconjugant cells while also counterseletcing against both donor and recipient strains. This ideally yields a "0 extinction probability" for transconjugant cells, which at times is not possible given the donor or recipient background levels of resistance to a given antibiotic. If this is true, we can then use the calculated non-zero extinction probability  as a correction factor to be carried throughout further calculations in the protocol.
+>> Yields the estimation for: experimental parameters, extinction probability <variable?>
 3.
 
 ### Phase II:
