@@ -12,9 +12,9 @@ We provide the following equation for conjugation rate as determined through lab
 The various phases of the protocol are designed to not only gather estimates of individual parameters in the above equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). We offer the following sequential framework to gather estimates of the equation components:
 
 ### Phase I: Validating Selection Scheme
-The goal here is to establish the basic parameters and growth characteristics of the individual strains of interest int he context of the growth conditions and mediums that will be used throughout. Selection of appropriate growth media, inhibitory media, incubation period, and initial densities is vital for accurately characterizing growth rates and planning future aspects of the experiment.
+The goal here is to establish the basic parameters and growth characteristics of the individual strains of interest in the context of the growth conditions and mediums that will be used throughout. Selection of appropriate growth media, inhibitory media, incubation period, and initial densities is vital for accurately characterizing growth rates and planning future aspects of the experiment.
 1. Collecting Bacterial Growth Curves
-> The LDM 
+> Ensures that you are able to isolate your strain of interest while it undergoes exponential growth, which is the only time in the growth cycle where a cell can perform conjugation. Collecting these preliminary data also allows for the selection of a time in which a bacterial isolate will be in the exponential growth phase and maintain the same growth rate throughout the experimental assay, which is 
 2. MIC Assays for Characterizing Strains
 3.
 
