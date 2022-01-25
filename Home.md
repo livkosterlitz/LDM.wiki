@@ -21,7 +21,8 @@ The goal here is to establish the basic parameters and growth characteristics of
 >> Yields the estimation for: **experimental parameters**, **extinction probability** <variable?>
 
 
-### Phase II:
+### Phase II: Determining the Conjugation Window 
+The goal here is to 
 1. 
 2.
 3.
