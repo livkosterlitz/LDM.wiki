@@ -1,10 +1,10 @@
 [Protocol overview](Home)
 
-**Phase 1**
+**Phase I**
  - [Validating selection scheme](Validating-selection-scheme)
 
-**Phase 2**
+**Phase II**
  - [Determining the conjugation window](LDM-conjugation-window)
 
-**Phase 3**
+**Phase III**
  - [Executing the LDM conjugation assay](LDM-conjugation-assay)
