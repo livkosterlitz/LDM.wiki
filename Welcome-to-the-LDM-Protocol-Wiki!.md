@@ -38,5 +38,5 @@ The goal here is to collect experimental values for the remaining variables need
 ______________________________________________________
 
 
-
+(something leftover from our 19Jan22 discussion):
 [Validating selection scheme](Validating-selection-scheme#7)
