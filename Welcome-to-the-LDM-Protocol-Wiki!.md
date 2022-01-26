@@ -39,4 +39,4 @@ ______________________________________________________
 
 
 (something leftover from our 19Jan22 discussion):
-[Validating selection scheme](Validating-selection-scheme#7)
+[Validating selection scheme](Validating-selection-scheme)
