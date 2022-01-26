@@ -40,10 +40,3 @@ ______________________________________________________
 
 
 [Validating selection scheme](Validating-selection-scheme#7)
-
-
-******* where is that one page with the extremely detailed version of the protocol outline? I would love to reference steps there, but I think for simplicity's sake we should really focus on having one outline and not multiple to reference *********
-
-(One idea I have is to create a place for justifications of steps/design of the protocol. Like a summary of steps and then a short blurb about the significance of each part as a whole. And what variables they provide in the overall equations)
-****** also: make sure to link citations to claims like the Luria Delbruck findings
-****** also: make sure to "center" equations with descriptions next to them (can't figure out how to do this)
