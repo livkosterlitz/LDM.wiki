@@ -1,21 +1,21 @@
 ## Overview
 
-The LDM Protocol derived its structure from the findings of the Luria-Delbrück fluctuation experiment[<sup>*</sup>](http://dx.doi.org/10.1093/genetics/28.6.491), which showed that a mutation event producing mutant cells is a stochastic process. Similarly, the method outlined in the LDM Protocol applies these dynamics to a conjugation event producing a transconjugant cell type -- this is different from previous approaches to describe transconjugant dynamics as a deterministic process. 
+The LDM Protocol has similarities to the Luria-Delbrück fluctuation experiment[<sup>*</sup>](http://dx.doi.org/10.1093/genetics/28.6.491) which is a method to estimate the mutation rate in the laboratory which relies on the stochasticity of mutations. Similarly, the LDM Protocol uses a similar framework to estimate the conjugation rate in the laboratory relying on the stochasticity of conjugation -- this is different from previous approaches which describe transconjugant dynamics as a deterministic process. 
 
-We provide the following equation for conjugation rate as determined through lab-gathered data:
+We provide the following equation for calculating the conjugation rate in the laboratory:
 
 > LDM Donor Conjugation Rate:        
 > <img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Lab%20Version%20LDM%20Equation.png" width="300">
 
 
 >
-The various phases of the protocol are designed to not only gather estimates of individual parameters in the above equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). We offer the following sequential framework to gather estimates of the equation components:
+The various phases of the protocol are designed to not only gather estimates of individual parameters in the above equation but is also a streamlined process to verify the modeling assumptions and ensure proper implementation. If certain assumptions are broken, we provide troubleshooting recommendations throughout. The protocol proceeds with three phases:
 ___________________________________________
 ### Phase I:   Validating Selection Scheme
-The goal here is to establish the basic parameters and growth characteristics of the individual strains of interest in the context of the growth conditions and mediums that will be used throughout. Selection of appropriate growth media, inhibitory media, incubation period, and initial densities is vital for accurately characterizing growth rates and planning future aspects of the experiment.
+The goal here is to establish basic growth characteristics of the individual strains of interest in the various growth conditions and mediums that will be used throughout. Selection of appropriate growth medium, inhibitory medium, incubation times, and initial densities is necessary for planning future aspects of the experiment.
 1. Collecting Bacterial Growth Curves
-> Ensures that you are able to isolate your strain of interest while it undergoes exponential growth, which is the only time in the growth cycle where a cell can perform conjugation. Collecting these preliminary data also allows for the selection of a time in which a bacterial isolate will be in the exponential growth phase and maintain the same growth rate throughout the experimental assay. 
->> Yields the estimation for: **ψ** (as part of the calculation for density at a given time D<sub>t</sub> , R<sub>t</sub>, or T<sub>t</sub>)
+> Ensures that the experimenter picks the appropriate incubation time to isolate each strain of interest in the intended period of growth. Typically this is exponential growth. This assay provides the experimenter with the target growth rate that needs to be maintained through the conjugation assay. We note that the modeling assumption is for a constant growth rate; therefore maintaining a maximum growth rate is not required.
+>> Yields the target **ψ** for donors and recipients to be maintained through the conjugation assay
 2. MIC Assays for Characterizing Strains
 > Allows for the purposeful selection of antibiotic concentrations that enable an environment that is simultaneously selecting for transconjugant cells while also counterseletcing against both donor and recipient strains. This ideally yields a "0 extinction probability" for transconjugant cells, which at times is not possible given the donor or recipient background levels of resistance to a given antibiotic. If this is true, we can then use the calculated non-zero extinction probability  as a correction factor to be carried throughout further calculations in the protocol.
 >> Yields the estimation for: **experimental parameters**, **extinction probability** <variable?>
