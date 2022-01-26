@@ -11,7 +11,7 @@ We provide the following equation for conjugation rate as determined through lab
 >
 The various phases of the protocol are designed to not only gather estimates of individual parameters in the above equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). We offer the following sequential framework to gather estimates of the equation components:
 ___________________________________________
-### Phase I: Validating Selection Scheme
+### Phase I:   Validating Selection Scheme
 The goal here is to establish the basic parameters and growth characteristics of the individual strains of interest in the context of the growth conditions and mediums that will be used throughout. Selection of appropriate growth media, inhibitory media, incubation period, and initial densities is vital for accurately characterizing growth rates and planning future aspects of the experiment.
 1. Collecting Bacterial Growth Curves
 > Ensures that you are able to isolate your strain of interest while it undergoes exponential growth, which is the only time in the growth cycle where a cell can perform conjugation. Collecting these preliminary data also allows for the selection of a time in which a bacterial isolate will be in the exponential growth phase and maintain the same growth rate throughout the experimental assay. 
@@ -22,18 +22,19 @@ The goal here is to establish the basic parameters and growth characteristics of
 
 ________________________________________________
 
-### Phase II: Determining the Conjugation Window 
+### Phase II:   Determining the Conjugation Window 
 The goal here is to choose a combination of incubation time and initial donor/recipient cell densities such that the probability of a conjugation event occurring is between 0 and 1. This will allow the assumption of constant growth in the LDM modeling equation to be satisfied, and provide the framework for planning "target" times and densities for the actual execution of the LDM protocol.
 1. Time and Density Screening Assay
-> Allows for visualization of a non-zero and non-one probability of conjugation occurring through a short assay surveying various densities of donor and recipient cultures in exponential phase left to incubate for various times before transonjugant-selecting media is added. Since the assay contains multiple replicate wells of each treatment, a non-zero and non-one conjugation probability will be identifiable by a mixture of turbid and non-turbid wells, as either all non-turbid or all turbid wells correspond to a conjugation probability of 0 or 1, respectively. 
+> Allows for visualization of a non-zero and non-one probability of conjugation occurring through a short assay surveying various densities of donor and recipient cultures in exponential phase left to incubate for various times before transconjugant-selecting media is added. Since the assay contains multiple replicate wells of each treatment, a non-zero and non-one conjugation probability will be identifiable by a mixture of turbid and non-turbid wells: as all replicate wells being non-turbid or all replicate wells being turbid correspond to a conjugation probability of 0 or 1, respectively. 
 >> Yields the estimation for:  **t'** , **D<sup>'</sup><sub>0</sub>** , **R<sup>'</sup><sub>0</sub>**
 
 ____________________________________________________________
 
-### Phase III: Executing the LDM Conjugation Assay
-1. 
-2.
-3. 
+### Phase III:   Executing the LDM Conjugation Assay
+The goal here is to collect experimental values for the remaining variables needed to use the LDM equation for estimating conjugation rate. By now, the previous steps should have provided target times and densities for donor and recipient cell manipulations, as well as concentration of selective media inclusions to ensure that the data provided from these experiments is validated and free of confounding factors.  
+1. LDM Conjugation Assay
+> By starting the cultures at known densities (as characterized by the growth curve for each strain used) and allowing them to reach a target density at which the cells will be in constant exponential growth (provided by the time and density screening assay), the mixing of donor and recipient cells in multiple replicates creates multiple conjugation mating assays. After incubation for various pre-determined time intervals, a large volume of transconjugant-selecting media added will: dilute the donor and recipient cultures enough to disrupt the formation of conjugation events, and select against any individual donors or individual non-conjugated recipient cell types. From further incubation and allowing populations of transconjugant cells (if present) to establish a population and render the replicate medium turbid, we can observe the proportion of non-turbid to turbid wells for a given time interval evaluated to provide an estimate for the rate of conjugation as outlined in the LDM equation provided (above). 
+>> Yields the estimation for: **γ<sub>D</sub>** 
 
 
  - [Validating selection scheme](Validating-selection-scheme#7)
