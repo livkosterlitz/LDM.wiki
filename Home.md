@@ -26,8 +26,9 @@ The goal here is to choose a combination of incubation time and initial donor/re
 1. Time and Density Screening Assay
 > Allows for visualization of a non-zero and non-one probability of conjugation occurring through a short assay surveying various densities of donor and recipient cultures in exponential phase left to incubate for various times before transonjugant-selecting media is added. Since the assay contains multiple replicate wells of each treatment, a non-zero and non-one conjugation probability will be identifiable by a mixture of turbid and non-turbid wells, as either all non-turbid or all turbid wells correspond to a conjugation probability of 0 or 1, respectively. 
 >> Yields the estimation for:  **t'** , **D<sup>'</sup><sub>0</sub>** , **R<sup>'</sup><sub>0</sub>**
-2.
-3.
+> 
+> 
+> 
 
 ### Phase III: 
 1. 
