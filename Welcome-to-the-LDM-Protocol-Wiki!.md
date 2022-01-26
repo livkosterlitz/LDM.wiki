@@ -35,7 +35,7 @@ The goal here is to collect experimental values for the remaining variables need
 1. LDM Conjugation Assay
 > By starting the cultures at known densities (as characterized by the growth curve for each strain used) and allowing them to reach a target density at which the cells will be in constant exponential growth (provided by the time and density screening assay), the mixing of donor and recipient cells in multiple replicates creates multiple conjugation mating assays. After incubation for various pre-determined time intervals, a large volume of transconjugant-selecting media added will: dilute the donor and recipient cultures enough to disrupt the formation of conjugation events, and select against any individual donors or individual non-conjugated recipient cell types. From further incubation and allowing populations of transconjugant cells (if present) to establish a population and render the replicate medium turbid, we can observe the proportion of non-turbid to turbid wells for a given time interval evaluated to provide an estimate for the rate of conjugation as outlined in the LDM equation provided (above). 
 >> Yields the estimation for: **γ<sub>D</sub>** 
-
+______________________________________________________
 
  - [Validating selection scheme](Validating-selection-scheme#7)
 
