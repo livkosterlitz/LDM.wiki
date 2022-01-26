@@ -22,8 +22,10 @@ The goal here is to establish the basic parameters and growth characteristics of
 
 
 ### Phase II: Determining the Conjugation Window 
-The goal here is to 
-1. 
+The goal here is to choose a combination of incubation time and initial donor/recipient cell densities such that the probability of a conjugation event occurring is between 0 and 1. This will allow the assumption of constant growth in the LDM modeling equation to be satisfied, and provide the framework for planning "target" times and densities for the actual execution of the LDM protocol.
+1. Time and Density Screening Assay
+> Allows for visualization of a non-zero and non-one probability of conjugation occurring through a short assay surveying various densities of donor and recipient cultures in exponential phase left to incubate for various times before transonjugant-selecting media is added. Since the assay contains multiple replicate wells of each treatment, a non-zero and non-one conjugation probability will be identifiable by a mixture of turbid and non-turbid wells, as either all non-turbid or all turbid wells correspond to a conjugation probability of 0 or 1, respectively. 
+>> Yields the estimation for: **t ̃'**
 2.
 3.
 
