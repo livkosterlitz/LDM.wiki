@@ -1,16 +1,16 @@
-## Welcome to the LDMprotocol Wiki!
+## Overview
 
 The LDM Protocol derived its structure from the findings of the Luria-Delbrück fluctuation experiment[<sup>*</sup>](http://dx.doi.org/10.1093/genetics/28.6.491), which showed that a mutation event producing mutant cells is a stochastic process. Similarly, the method outlined in the LDM Protocol applies these dynamics to a conjugation event producing a transconjugant cell type -- this is different from previous approaches to describe transconjugant dynamics as a deterministic process. 
 
 We provide the following equation for conjugation rate as determined through lab-gathered data:
 
 > LDM Donor Conjugation Rate:        
-<img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Lab%20Version%20LDM%20Equation.png" width="300">
+> <img src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Lab%20Version%20LDM%20Equation.png" width="300">
 
 
 >
 The various phases of the protocol are designed to not only gather estimates of individual parameters in the above equation, but also to create a sequential process where checks are in place to confirm assumptions or determine specific ways in which to alter the parameters of the experiment itself (ie: conjugation window, antibiotic concentrations). We offer the following sequential framework to gather estimates of the equation components:
-
+___________________________________________
 ### Phase I: Validating Selection Scheme
 The goal here is to establish the basic parameters and growth characteristics of the individual strains of interest in the context of the growth conditions and mediums that will be used throughout. Selection of appropriate growth media, inhibitory media, incubation period, and initial densities is vital for accurately characterizing growth rates and planning future aspects of the experiment.
 1. Collecting Bacterial Growth Curves
@@ -20,17 +20,17 @@ The goal here is to establish the basic parameters and growth characteristics of
 > Allows for the purposeful selection of antibiotic concentrations that enable an environment that is simultaneously selecting for transconjugant cells while also counterseletcing against both donor and recipient strains. This ideally yields a "0 extinction probability" for transconjugant cells, which at times is not possible given the donor or recipient background levels of resistance to a given antibiotic. If this is true, we can then use the calculated non-zero extinction probability  as a correction factor to be carried throughout further calculations in the protocol.
 >> Yields the estimation for: **experimental parameters**, **extinction probability** <variable?>
 
+________________________________________________
 
 ### Phase II: Determining the Conjugation Window 
 The goal here is to choose a combination of incubation time and initial donor/recipient cell densities such that the probability of a conjugation event occurring is between 0 and 1. This will allow the assumption of constant growth in the LDM modeling equation to be satisfied, and provide the framework for planning "target" times and densities for the actual execution of the LDM protocol.
 1. Time and Density Screening Assay
 > Allows for visualization of a non-zero and non-one probability of conjugation occurring through a short assay surveying various densities of donor and recipient cultures in exponential phase left to incubate for various times before transonjugant-selecting media is added. Since the assay contains multiple replicate wells of each treatment, a non-zero and non-one conjugation probability will be identifiable by a mixture of turbid and non-turbid wells, as either all non-turbid or all turbid wells correspond to a conjugation probability of 0 or 1, respectively. 
 >> Yields the estimation for:  **t'** , **D<sup>'</sup><sub>0</sub>** , **R<sup>'</sup><sub>0</sub>**
-> 
-> 
-> 
 
-### Phase III: 
+____________________________________________________________
+
+### Phase III: Executing the LDM Conjugation Assay
 1. 
 2.
 3. 
