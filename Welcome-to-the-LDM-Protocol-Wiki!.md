@@ -26,7 +26,7 @@ ________________________________________________
 The goal here is to choose a combination of incubation time and initial donor/recipient cell densities such that the probability of a conjugation event occurring is between 0 and 1. This will allow the assumption of constant growth in the LDM modeling equation to be satisfied, and provide the framework for planning "target" times and densities for the actual execution of the LDM protocol.
 1. Time and Density Screening Assay
 > Allows for visualization of a non-zero and non-one probability of conjugation occurring through a short assay surveying various densities of donor and recipient cultures in exponential phase left to incubate for various times before transconjugant-selecting media is added. Since the assay contains multiple replicate wells of each treatment, a non-zero and non-one conjugation probability will be identifiable by a mixture of turbid and non-turbid wells: as all replicate wells being non-turbid or all replicate wells being turbid correspond to a conjugation probability of 0 or 1, respectively. 
->> Yields the estimation for:  **t'** , **D<sup>'</sup><sub>0</sub>** , **R<sup>'</sup><sub>0</sub>** , **P<sub>0</sub>**
+>> Yields the estimation for:  **![F2]'** , **D<sup>'</sup><sub>0</sub>** , **R<sup>'</sup><sub>0</sub>** , **![F1]<sub>0</sub>**
 
 ____________________________________________________________
 
@@ -36,6 +36,8 @@ The goal here is to collect experimental values for the remaining variables need
 > By starting the cultures at known densities (as characterized by the growth curve for each strain used) and allowing them to reach a target density at which the cells will be in constant exponential growth (provided by the time and density screening assay), the mixing of donor and recipient cells in multiple replicates creates multiple conjugation mating assays. After incubation for various pre-determined time intervals, a large volume of transconjugant-selecting media added will: dilute the donor and recipient cultures enough to disrupt the formation of conjugation events, and select against any individual donors or individual non-conjugated recipient cell types. From further incubation and allowing populations of transconjugant cells (if present) to establish a population and render the replicate medium turbid, we can observe the proportion of non-turbid to turbid wells for a given time interval evaluated to provide an estimate for the rate of conjugation as outlined in the LDM equation provided (above). 
 >> Yields the estimation for: **γ<sub>D</sub>** , **f** 
 (correction factor for number of experimental volume units per mL. Recommended to use 1 mL volumes for ease, thus f = 1)
+
+
 ______________________________________________________
 
 
@@ -43,4 +45,5 @@ ______________________________________________________
 [Validating selection scheme](Validating-selection-scheme)
 
 
-[F1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\hat{p}
+[F1]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{P}
+[F2]: http://chart.apis.google.com/chart?cht=tx&chl=\tilde{t}
