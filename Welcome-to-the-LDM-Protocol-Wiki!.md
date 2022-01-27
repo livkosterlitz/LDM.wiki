@@ -41,3 +41,6 @@ ______________________________________________________
 
 (something leftover from our 19Jan22 discussion):
 [Validating selection scheme](Validating-selection-scheme)
+
+
+[F1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\hat{p}
