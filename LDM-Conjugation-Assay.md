@@ -181,4 +181,9 @@
 
 **_Day 4 timing: variable_**
 
+9. Assess deep-well microtiters for intact controls. Discard any deep-well microtiter plates from use in data analysis if any of the following controls fail: donor alone control (expect no growth), recipient alone control (expect no growth), transconjugant control (expect growth), mating controls (expect no growth).
+>
+10. Collect proportion of non-turbid to turbid wells for each time point analyzed.
+>> 
+
 
