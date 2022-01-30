@@ -174,9 +174,18 @@
 
 **_Day 4 timing: _**
 
-<a name="12"></a> 12. Calculate the growth rate for the donor and recipient strains during mating incubation.
+<a name="12"></a> 12. Calculate the growth rate for the donor and recipient strains during mating incubation using equation [1.6].
+<p align="center">
+<img width="180" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_conjugation_window/Images/growth_rate_formula.png"> 
+</p> 
 
-<a name="13"></a> 13. Determine possible conjugation windows
+> <a name="Ψ"></a> Ψ = growth rate (can be denoted as Ψ<sub>D</sub> or Ψ<sub>R</sub> for donor or recipient, accordingly)
+>
+> <a name="N"></a> N<sub>t</sub> = population density sampled at times "a" and "b"
+>
+> <a name="t"></a> t = time of incubation, "a" and "b"
+
+<a name="13"></a> 13. Determine possible conjugation windows, choosing representative times that fit the criteria of showing mixed ability to form transconjugants (indicated by mixed turbidity of wells analyzed) in the given incubation times (t<sub>a</sub>, t<sub>b</sub>) and densities (N<sub>t</sub>) of donor and recipient populations mixed. 
 
 <a name="14"></a> 14. Select a density and time combination that conforms to the modeling assumptions. 
 
