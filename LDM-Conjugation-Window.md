@@ -111,7 +111,7 @@
 
 <a name="9"></a> 9. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding columns in a deep-well microtiter plate. <br /> _Note: One deep well microtiter plate is used for each initial density tested._ <br /> _Note: Replicate mating wells are created for each density-time treatment which is a useful component of the experimental design to increase the likelihood of estimating the conjugation window._ <br /> _Note: The cultures will be diluted 1:10 with the transconjugant-selecting medium; therefore, the culture volume needs to allow for a 1:10 dilution in the deep-well microtiter plate._ 
 <p align="center">
-<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_plate_map_phase2.png"> 
+<img width="400" src=""> 
 </p>  
 
 > **Execute all steps for both initial density treatments (10<sup>-3</sup> and 10<sup>-4</sup>). Each treatment gets a deep-well plate.**
@@ -132,7 +132,7 @@
 
 * <a name="10.1"></a> 10.1. Mix the donor and recipient cultures created for the mating cultures in [Step 9](#9) into the corresponding well in the deep-well microtiter plate. <br /> _Note: The mating controls are created at each time point to confirm that plasmid conjugation is not occurring after the transconjugant-selecting medium is added._
 <p align="center">
-<img width="1100" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_conjugation_window/Images/conjugation_window_overview.png"> 
+<img width="1100" src=""> 
 </p>  
 
 >> <a name="10.1.a"></a> 10.1.a. Add 50 μl of the donor control cultures to the corresponding mating control wells using a multi-channel pipette. 
@@ -141,7 +141,7 @@
 
 * <a name="10.2"></a> 10.2. Add transconjugant-selecting medium to dilute all the designated cultures wells ten-fold. 
 <p align="center">
-<img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Transconjugant-selecting-medium.png"> 
+<img width="1100" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_conjugation_window/Images/conjugation_window_overview.png"> 
 </p>  
 
 >> <a name="10.2.a"></a> 10.2.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
@@ -150,7 +150,7 @@
 
 * <a name="10.3"></a> 10.3. Determine the culture density for the donor and the recipient cultures.
 <p align="center">
-<img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Culture_density.png"> 
+<img width="1100" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Culture_density.png"> 
 </p>  
 
 >> <a name="10.3.a"></a> 10.3.a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
