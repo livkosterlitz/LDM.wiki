@@ -8,8 +8,22 @@
 | Day 4 | [Calculate the conjugation rate](#Calculate-the-conjugation-rate)| 
 
 ## Materials
+* Petri dishes
+* Pipettes
+* Pipette tips ()
+* Microtiter plates
+* Deep well microtiter plates (1 mL wells)
+* Falcon tubes (15 mL)
+* Sterile reservoirs (300 mL)
+* Sterile glass rod or sterile glass beads
+* Luria-Bertani broth (LB)
+* Saline buffer
+* Freezer stocks of strains of interest
+* Antibiotics for strains of interest
 
 ## Equipment
+* Orbital shaker
+* Vortexer
 
 ## Protocol
 
@@ -19,7 +33,7 @@
 
 <a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red), recipients (blue), and transconjugants (purple, isolated in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme). Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
 <p align="center">
-<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_overnight/Images/Plate_generic_overnight_map.png"> 
+<img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_overnight/Images/Plate_generic_overnight_map.png"> 
 </p>  
 
 > <a name="1.a"></a> 1.a. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_overnight/Plate_map_overnight_cultures.pdf). Supplement the donor and transconjugant culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
@@ -34,7 +48,7 @@
 
 **_Day 2 timing: cycle between 5 min and variable incubations_**
 
-<a name="3"></a> 3. Transfer the donor, recipient, and transconjugant cultures created in [Step 1](#1) by inoculating fresh growth medium. Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid. 
+<a name="3"></a> 3. Transfer the donor, recipient, and transconjugant cultures created in [Step 1](#1) by inoculating fresh growth medium to create a 1:100 dilution of previous culture. Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid. 
 
 > <a name="3.a"></a> 3.a. Add 247.5 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_transfers/Plate_map_transfer_cultures.pdf). Supplement the donor and transconjugant culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
 
@@ -104,7 +118,7 @@
 
 * <a name="7.4"></a> 7.4. Add the diluted donor (red), recipient (blue), transconjugant (purple), and mating (grey) cultures into the corresponding wells in a deep-well microtiter plate.
 <p align="center">
-<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Conjugation_plate_map_phase3.png"> 
+<img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Conjugation_plate_map_phase3.png"> 
 </p>  
 
 >> **One deep-well plate equals one replicate of the conjugation assay yielding one estimate of the conjugation rate. All steps are written for one replicate of the assay. More than one replicate per day is easily done by increasing the volumes.**
@@ -141,7 +155,7 @@
 
 * <a name="8.2"></a> 8.2. Mix the appropriate donor and recipient cultures into the corresponding well in the deep-well microtiter plate to create the mating control cultures. 
 <p align="center">
-<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Mating_controls_phase3.png"> 
+<img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Mating_controls_phase3.png"> 
 </p>  
 
 >> <a name="8.2.a"></a> 8.2.a. Add 50 μl of the donor control cultures to the corresponding mating control wells using a multi-channel pipette.
@@ -150,7 +164,7 @@
 
 * <a name="8.3"></a> 8.3. Add transconjugant-selecting medium to dilute all the designated culture wells ten-fold to stop the conjugation assay. 
 <p align="center">
-<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Conjugation_plate_transconjugant_media.png"> 
+<img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/LDM_conjugation_assay/plate_map_conjugation_assay/Images/Conjugation_plate_transconjugant_media.png"> 
 </p>  
 
 >> <a name="8.3.a"></a> 8.3.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
