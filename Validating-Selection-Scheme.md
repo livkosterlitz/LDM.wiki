@@ -273,9 +273,9 @@
 
 <a name="19"></a> 19. Calculate the transconjugant establishment probability for the transconjugant-selecting medium conditions.
 
-> <a name="19.a"></a> 19.a Record the turbidity information of each deep-well plate every day for 5 days._
+> <a name="19.a"></a> 19.a Record the turbidity information of each deep-well plate every day for 5 days.
 
-> <a name="19.b"></a> 19.b Calculate the establishment probability._
+> <a name="19.b"></a> 19.b Calculate the establishment probability.
 
 
 
