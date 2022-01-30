@@ -181,9 +181,26 @@
 
 **_Day 4 timing: variable_**
 
-9. Assess deep-well microtiters for intact controls. Discard any deep-well microtiter plates from use in data analysis if any of the following controls fail: donor alone control (expect no growth), recipient alone control (expect no growth), transconjugant control (expect growth), mating controls (expect no growth).
+<a name="9"></a> 9. Assess deep-well microtiters for intact controls. Discard any deep-well microtiter plates from use in data analysis if any of the following controls fail: donor alone control (expect no growth), recipient alone control (expect no growth), transconjugant control (expect growth), mating controls (expect no growth).
 >
-10. Collect proportion of non-turbid to turbid wells for each time point analyzed.
->> 
+<a name="10"></a> 10. Collect proportion of non-turbid to total number of wells analyzed for each time point sampled. 
+> w = number of non-turbid wells observed
+>
+> W = total number of wells observed
+<p align="center">
+<img width="100" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/LDM_conjugation_assay/plate_map_conjugation_assay/Images/LDM_equation_well_turbidity.png"> 
+</p>  
 
+<a name="11"></a> 11. Collect estimates of population density for donor and recipient cells for each time point sampled.
+> <a name="11.1"></a> 11.1 Count colonies on Petri dishes with selective media to estimate the total population density from culture plated. See example [plating data collection spreadsheet](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/LDM_conjugation_assay/plate_map_conjugation_assay/Density_plating.pdf) for organization and analysis of multiple timepoints plated. 
+>
+> D<sub>t</sub> = density of donor population at time sampled **t**
+>
+> R<sub>t</sub> = density of recipient population at time sampled **t**
+
+
+<a name="12"></a> 12. Use previous estimates collected (D<sub>0</sub> , R<sub>0</sub>, f) along with LDM-experimentally gathered estimates to calculate the donor conjugation rate (γ<sub>D</sub>) from the LDM equation rearranged for laboratory-collected values:
+<p align="center">
+<img width="300" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Misc.%20Images/Lab%20Version%20LDM%20Equation.png"> 
+</p>  
 
