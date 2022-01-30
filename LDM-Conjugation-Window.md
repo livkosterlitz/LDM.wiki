@@ -8,8 +8,23 @@
 | Day 4 | [Determine the conjugation window](#Determine-the-conjugation-window) ([Step 12](#12) - [14](#14))| 
 
 ## Materials
+* Petri dishes
+* Pipettes
+* Pipette tips
+* Microtiter plates
+* Deep well microtiter plates (1 mL wells)
+* Falcon tubes (50 mL)
+* Sterile reservoirs
+* Sterile glass rod or sterile glass beads 
+* Freezer stocks of strains of interest
+* Antibiotics for strains of interest
+
+
 
 ## Equipment
+* Mini orbital shaker
+* Vortexer
+
 
 ## Protocol
 
@@ -19,7 +34,7 @@
 
 <a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red), recipients (blue), and transconjugants (purple, isolated in [Part 1](https://github.com/livkosterlitz/LDMprotocol/wiki/Validating-selection-scheme)). Supplement the donor and transconjugant culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
 <p align="center">
-<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_overnight/Images/Plate_generic_overnight_map.png"> 
+<img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_overnight/Images/Plate_generic_overnight_map.png"> 
 </p>  
 
 > <a name="1.a"></a> 1.a. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_overnight/Plate_map_overnight_cultures.pdf). Supplement the donor and transconjugant culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
@@ -117,7 +132,7 @@
 
 * <a name="10.1"></a> 10.1. Mix the donor and recipient cultures created for the mating cultures in [Step 9](#9) into the corresponding well in the deep-well microtiter plate. <br /> _Note: The mating controls are created at each time point to confirm that plasmid conjugation is not occurring after the transconjugant-selecting medium is added._
 <p align="center">
-<img width="1100" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Determining_the_conjugation_window/plate_map_conjugation_window/Images/Mating_controls.png"> 
+<img width="1100" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_conjugation_window/Images/conjugation_window_overview.png"> 
 </p>  
 
 >> <a name="10.1.a"></a> 10.1.a. Add 50 μl of the donor control cultures to the corresponding mating control wells using a multi-channel pipette. 
