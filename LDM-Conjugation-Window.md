@@ -10,11 +10,11 @@
 ## Materials
 * Petri dishes
 * Pipettes
-* Pipette tips
+* Pipette tips (10 mL, 5 mL, 300 uL, 10 uL)
 * Microtiter plates
 * Deep well microtiter plates (1 mL wells)
-* Falcon tubes (50 mL)
-* Sterile reservoirs
+* Falcon tubes (15 mL, 50 mL)
+* Sterile reservoirs (300 mL)
 * Sterile glass rod or sterile glass beads 
 * Freezer stocks of strains of interest
 * Antibiotics for strains of interest
