@@ -170,9 +170,9 @@
 
 ### <a name="Determine-the-conjugation-window"></a> **Determine the conjugation window** 
 
-** All steps below need the details **
 
-**_Day 4 timing: _**
+
+**Day 4 timing: varies**
 
 <a name="12"></a> 12. Calculate the growth rate for the donor and recipient strains during mating incubation using equation [1.6].
 <p align="center">
@@ -186,6 +186,16 @@
 > <a name="t"></a> t = time of incubation, "a" and "b"
 
 <a name="13"></a> 13. Determine possible conjugation windows, choosing representative times that fit the criteria of showing mixed ability to form transconjugants (indicated by mixed turbidity of wells analyzed) in the given incubation times (t<sub>a</sub>, t<sub>b</sub>) and densities (N<sub>t</sub>) of donor and recipient populations mixed. 
+<p align="center">
+<img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_conjugation_window/Images/conjugation_window_determination.png"> 
+</p> 
 
-<a name="14"></a> 14. Select a density and time combination that conforms to the modeling assumptions. 
+
+<a name="14"></a> 14. Select a density and time combination that conforms to the modeling assumptions. See **SI Table 3** for summary of modeling assumptions across various models referenced. For the LDM model, we assume the following:
+ * Conjugation events follow mass-action kinetics
+ * The segregative loss rate of the focal plasmid is zero
+ * Processes of conjugation and growth are not resource dependent
+ * The cell populations grow exponentially (ie: at a constant growth rate)
+
+If the following conditions are satisfied by the preliminary data collected and appropriate experimental conditions determined (ie: growth rate, incubation time, densities at which to mix donor and recipient strains to produce conjugation window), then Phase III may be executed. 
 
