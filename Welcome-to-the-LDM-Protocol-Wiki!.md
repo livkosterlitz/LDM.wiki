@@ -18,7 +18,7 @@ The goal here is to establish basic growth characteristics of the individual str
 >> Yields the target **ψ** for donors and recipients to be maintained through the conjugation assay
 2. MIC Assays for Characterizing Strains
 > Allows for the purposeful selection of antibiotic concentrations that enable an environment that is simultaneously selecting for transconjugant cells while also counterseletcing against both donor and recipient strains. This ideally yields a "0 extinction probability" for transconjugant cells, which at times is not possible given the donor or recipient background levels of resistance to a given antibiotic. If this is true, we can then use the calculated non-zero extinction probability  as a correction factor to be carried throughout further calculations in the protocol.
->> Yields the estimation for: **experimental parameters**, **extinction probability** <variable?>
+>> Yields the estimation for: **experimental parameters**, **Π** (**extinction probability**, see SI Section 6d for details and assay) 
 
 ________________________________________________
 
