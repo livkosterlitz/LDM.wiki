@@ -172,7 +172,7 @@
 
 
 
-**Day 4 timing: varies**
+**_Day 4 timing: varies_**
 
 <a name="12"></a> 12. Calculate the growth rate for the donor and recipient strains during mating incubation using equation [1.6].
 <p align="center">
