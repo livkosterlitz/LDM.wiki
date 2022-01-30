@@ -39,7 +39,7 @@
 
 <a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red) and recipients (blue) by adding 250 uL of LB medium to the designated wells in a standard microtiter plate according to the plate map. Supplement the donor culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
 <p align="center">
-<img width="400" src=""> 
+<img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/plate_map_overnight/Images/Plate_generic_overnight_map.png"> 
 </p>  
 
 > <a name="1.a"></a> 1.a. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_overnight/Plate_map_overnight_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
