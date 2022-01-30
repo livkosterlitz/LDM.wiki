@@ -140,8 +140,7 @@
 >> <a name="10.1.b"></a> 10.1.b. Add 50 μl of the recipient control cultures to the corresponding mating control wells using a multi-channel pipette. 
 
 * <a name="10.2"></a> 10.2. Add transconjugant-selecting medium to dilute all the designated cultures wells ten-fold. 
-<p align="center">
-<img width="1100" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_conjugation_window/Images/conjugation_window_overview.png"> 
+<p align="center"> <img width="700" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Determining_the_conjugation_window/plate_map_conjugation_window/Images/conjugation_window_overview.png"> 
 </p>  
 
 >> <a name="10.2.a"></a> 10.2.a. Make 100 ml of transconjugant-selecting medium, Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) and Streptomycin (25 μg ml<sup>-1</sup> working concentration)
