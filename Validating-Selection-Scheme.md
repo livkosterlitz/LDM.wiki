@@ -194,7 +194,7 @@
 > <a name="10.c"></a> 10.c. [Analyze](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis.R) cell density to calculate growth rate and to [plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density and growth rate overtime to determine the lag and exponential phase timing. 
 
 <p align="center">
-  <img width="800" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/analyzed_MIC_data.pdf">
+  <img width="800" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/collect_bacterial_growth_curves/Plots/Growth_curve_figure.png">
 </p>  
 
 ***
