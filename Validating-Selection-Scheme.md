@@ -56,7 +56,7 @@
 
 <a name="3"></a> 3. Transfer the donor and recipient cultures created in [Step 1](#1) by inoculating fresh growth medium. Supplement the donor culture medium with the appropriate selection to maintain the plasmid. 
 
-> <a name="3.a"></a> 3.a. Add 247.5 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_transfers/Plate_map_transfer_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
+> <a name="3.a"></a> 3.a. Add 247.5 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/plate_map_transfers/Plate_map_transfer_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
 
 > <a name="3.b"></a> 3.b. Transfer 2.5 μl (1:100 dilution) from the overnight donor and recipient cultures separately into the appropriate wells. 
 
