@@ -1,5 +1,6 @@
 ## Overview
-> The indented steps throughout the protocol are specific to the training strains, BK450 and BK451, to provide a concrete example. All of the indentations need to be adapted to the specific strains of interest. 
+> The indented steps with gray text throughout the protocol are specific to the **training strains** BK450 and BK451, to provide a concrete example. All of the indentations need to be adapted to the specific strains of interest. 
+>> All of the protocol steps are intended to be performed in a sterile environment (ie: within a sterile hood or within 6 inches of a flame) using proper sterile technique to avoid contamination and subsequent obscurity of results.
 
 | Day | Steps | 
 | :--- | :--- | 
@@ -19,6 +20,7 @@
 * Luria-Bertani (LB) broth
 * Luria-Bertani (LB) agar
 * Saline Buffer
+* Freezer stocks for strains of interest
 * Antibiotics for strains of interest
 
 > * Tetracycline 
@@ -35,9 +37,9 @@
 
 **_Day 1 timing: 5 min, overnight incubation_**
 
-<a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red) and recipients (blue). Supplement the donor culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
+<a name="1"></a> 1. Start overnight cultures from freezer stocks of the donors (red) and recipients (blue) by adding 250 uL of LB medium to the designated wells in a standard microtiter plate according to the plate map. Supplement the donor culture medium with the appropriate selection to maintain the plasmid (red-medium). Surround the culture wells with sterile growth medium (yellow-medium) as contamination controls.
 <p align="center">
-<img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_overnight/Images/Plate_generic_overnight_map.png"> 
+<img width="400" src=""> 
 </p>  
 
 > <a name="1.a"></a> 1.a. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_overnight/Plate_map_overnight_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
