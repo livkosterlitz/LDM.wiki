@@ -42,7 +42,7 @@
 <img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/plate_map_overnight/Images/Plate_generic_overnight_map.png"> 
 </p>  
 
-> <a name="1.a"></a> 1.a. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_overnight/Plate_map_overnight_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
+> <a name="1.a"></a> 1.a. Add 250 μl of LB medium to designated wells in a standard microtiter plate according to the [plate map](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/plate_map_overnight/Plate_map_overnight_cultures.pdf). Supplement the donor culture medium with Tetracycline (7.5 μg ml<sup>-1</sup> working concentration) to maintain the plasmid. 
 >> * Avoid using the outer wells of the microtiter plate due to evaporation from these wells. 
 >> * Avoid inoculating cultures in adjacent wells and surround the culture wells with sterile growth medium for contamination controls.
 
