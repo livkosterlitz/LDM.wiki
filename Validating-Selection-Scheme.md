@@ -63,7 +63,7 @@
 <a name="4"></a> 4. Mix at a 1:1 ratio the donor and recipient cultures in [Step 1](#1) to create three replicate mating cultures (gray-shading). <br /> _Note: These mating cultures allow for plasmid conjugation between donors and recipients to create transconjugants. This will (1) verify that transconjugants can form in the liquid condition, and (2) generate the transconjugant strain that will verify the transconjugant-selecting conditions during the MIC assay._
 
 <p align="center">
-  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/plate_map_transfers/Images/Plate_generic_transfer_map_.png">
+  <img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/plate_map_transfers/Images/Plate_generic_transfer_map_.png">
 </p>  
 
 > <a name="4.a"></a> 4.a. Transfer 1.25 μl from the overnight donor cultures into the mating wells.
@@ -85,7 +85,7 @@
 * <a name="6.1"></a> 6.1. Dilute the donor, recipient, and mating cultures created on day 2 in [Step 3 and 4](#3) and inoculate a 96-well deepwell plate with the dilute cultures in the appropriate columns.
 
 <p align="center">
-  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Images/innoculate_bacterial_growth_plate.png">
+  <img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/collect_bacterial_growth_curves/Images/innoculate_bacterial_growth_plate.png">
 </p>  
 
 >> <a name="6.1.a"></a> 6.1.a. Prepare the donor and recipient cultures to be evaluated by diluting (1:1000) enough saturated overnight culture from [Step 3 and 4](#3) in sterile growth medium to obtain 100 μl for each time sample. <br /> _Note: 100 μl in a 96-well deepwell plate is the same conditions which will be used for the conjugation test; therefore this growth curve assay will provide information about the growth dynamics during the conjugation test._
@@ -95,7 +95,7 @@
 * <a name="6.2"></a> 6.2. Determine the culture density for the donor and the recipient cultures created in [Step 6.1](#6.1) at consistent time intervals, one time interval corresponds to one row in the microtiter plate. Repeat this step for each time sample. 
 
 <p align="center">
-  <img width="800" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Images/sampling_bacterial_growth_plate.png">
+  <img width="800" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/collect_bacterial_growth_curves/Images/sampling_bacterial_growth_plate.png">
 </p>  
 
 >> <a name="6.2.a"></a> 6.2.a. Add 270 μl of sterile saline to designated wells in a standard microtiter plate. One column of dilutions is needed for each sample.
@@ -119,7 +119,7 @@
 * <a name="7.1"></a> 7.1. Create the MIC microtiter plate with a two-fold gradient of transconjugant-selecting medium. 
 
 <p align="center">
-  <img width="300" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/MIC_plate.png">
+  <img width="300" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/MIC_plate.png">
 </p>  
 
 >> <a name="7.1.a"></a> 7.1.a. Prepare the transconjugant-selecting medium to be evaluated, 60 μg/ml tetracycline (Tet) + 200 μg/ml streptomycin (Str), at 2X the concentration (120 μg/ml Tet + 400 μg/ml Str) by diluting enough Tet (15 mg/ml) and Str (100mg/ml) stock in sterile growth medium to obtain 500 μl for each MIC replicate. 
@@ -133,7 +133,7 @@
 * <a name="7.2"></a> 7.2. Dilute the donor, recipient, and mating cultures created in [Step 3 and 4](#3) and inoculate the MIC 96-well deepwell plate with the dilute cultures in the appropriate columns. <br /> _Note: If transconjugants are at too low of a percentage in the mating cultures, transconjugants may not get into the MIC plate if the dilution factor is too large. Thus, the MIC for the "transconjugant" may appear to be equal to the maximum MIC of the donors and recipients._
 
 <p align="center">
-  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/innoculated_MIC_plate.png">
+  <img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/innoculated_MIC_plate.png">
 </p>  
 
 >> <a name="7.2.a"></a> 7.2.a. Prepare the donor, recipient, and mating cultures to be evaluated by diluting (1:100) enough saturated overnight culture from [Step 3 and 4](#3) in sterile growth medium to obtain 500 μl for each MIC sample well. 
@@ -143,7 +143,7 @@
 * <a name="7.3"></a> 7.3. Incubate the MIC microtiter plate. 
 
 <p align="center">
-  <img width="400" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/incubated_MIC_plate.png">
+  <img width="400" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/Images/incubated_MIC_plate.png">
 </p>  
 
 >> <a name="7.3.a"></a> 7.3.a. Incubate the microtiter plate for 24 h at 37°C on a mini orbital shaker at 400rpm.
@@ -194,7 +194,7 @@
 > <a name="10.c"></a> 10.c. [Analyze](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis.R) cell density to calculate growth rate and to [plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density and growth rate overtime to determine the lag and exponential phase timing. 
 
 <p align="center">
-  <img width="800" src="https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.png">
+  <img width="800" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/analyzed_MIC_data.pdf">
 </p>  
 
 ***
