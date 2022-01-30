@@ -10,11 +10,11 @@
 ## Materials
 * Petri dishes
 * Pipettes
-* Pipette tips ()
+* Pipette tips
 * Microtiter plates
 * Deep well microtiter plates (1 mL wells)
 * Falcon tubes (15 mL)
-* Sterile reservoirs (300 mL)
+* Sterile reservoirs 
 * Sterile glass rod or sterile glass beads
 * Luria-Bertani broth (LB)
 * Saline buffer
@@ -179,6 +179,6 @@
 
 ### <a name="Calculate-the-conjugation-rate"></a> **Calculate the conjugation rate** 
 
-**_Day 4 timing: _**
+**_Day 4 timing: variable_**
 
 
