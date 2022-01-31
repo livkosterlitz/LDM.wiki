@@ -104,7 +104,7 @@
 
 >> <a name="6.2.c"></a> 6.2.c. Tenfold serially dilute by taking 30 μl of the 10<sup>-1</sup> concentrated culture into the second well in the column to create a 10<sup>-2</sup> concentrated culture by mixing extensively with the 270 μl of sterile saline. This can be done in all columns simultaneously using a multichannel pipette. Repeat this step, using fresh tips each time, until the tenfold dilution gradient is complete. <br /> _Note: I typically mix each sample ten times per dilution to ensure complete mixing_.
 
->> <a name="6.2.d"></a> 6.2.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/density_plating.pdf). Spread the dilution over the plate by shaking with beads or using a spreader. 
+>> <a name="6.2.d"></a> 6.2.d. Plate the appropriate dilutions by dispersing 100 μl of each dilution onto the appropriately marked agar growth plates according to the [plating scheme](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/collect_bacterial_growth_curves/density_plating.pdf). Spread the dilution over the plate by shaking with beads or using a spreader. 
 
 >> <a name="6.2.e"></a> 6.2.e. Incubate the plates overnight at 37°C to allow colonies to form. 
 
@@ -157,7 +157,7 @@
 
 <a name="8"></a> 8. Calculate the transconjugant selection MIC for each cell type by analyzing the MIC microtiter plate created in [Step 7](#7) <br /> _Note: The transconjugant-selecting concentration to be chosen for the next phase of the protocol should be below the MIC for transconjugants and above the MIC for the donors and the recipients._
 
-> <a name="8.a"></a> 8.a. [Record the turbidity](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/analyzed_MIC_data.pdf) information from the MIC plate. 
+> <a name="8.a"></a> 8.a. [Record the turbidity](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/estimate_minimum_inhibitory_concentration/analyzed_MIC_data.pdf) information from the MIC plate. 
 
 > <a name="8.b"></a> 8.b. Analyze the turbidity data to select the transconjugant-selecting medium concentration, Tet 7.5 μg/ml : Str 25 μg/ml. 
 
@@ -187,11 +187,11 @@
 
 <a name="10"></a> 10. Calculate the length of the lag phase for the donor and the recipient strains.
 
-> <a name="10.a"></a> 10.a. Count and [record](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Example_data/recorded_density_plating.pdf) the colony number and its corresponding dilution. 
+> <a name="10.a"></a> 10.a. Count and [record](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/collect_bacterial_growth_curves/Example_data/recorded_density_plating.pdf) the colony number and its corresponding dilution. 
 
 > <a name="10.b"></a> 10.b. Calculate cell density (CFUs per ml) taking into account the dilution factor and the plating volume.
 
-> <a name="10.c"></a> 10.c. [Analyze](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/growth_curve_analysis.R) cell density to calculate growth rate and to [plot](https://github.com/livkosterlitz/LDMprotocol/blob/main/Validating_selection_scheme/Collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density and growth rate overtime to determine the lag and exponential phase timing. 
+> <a name="10.c"></a> 10.c. [Analyze](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/collect_bacterial_growth_curves/growth_curve_analysis.R) cell density to calculate growth rate and to [plot](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/collect_bacterial_growth_curves/Plots/Growth_curve_figure.pdf) the cell density and growth rate overtime to determine the lag and exponential phase timing. 
 
 <p align="center">
   <img width="800" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/Validating_selection_scheme/collect_bacterial_growth_curves/Plots/Growth_curve_figure.png">
