@@ -9,7 +9,7 @@ We provide the following equation for calculating the conjugation rate in the la
 
 
 >
-The various phases of the protocol are designed to not only gather estimates of individual parameters in the above equation but is also a streamlined process to verify the modeling assumptions and ensure proper implementation. If certain assumptions are broken, we provide troubleshooting recommendations throughout. The protocol proceeds with three phases:
+The various phases of the protocol are designed to not only gather estimates of individual parameters in the above equation but also a streamlined process to ensure proper implementation such as to verify the modeling assumptions. If certain assumptions are found to be broken in the experimental system, we provide troubleshooting recommendations throughout. The protocol proceeds with three phases:
 ___________________________________________
 ### Phase I:   Validating Selection Scheme
 The goal here is to establish basic growth characteristics of the individual strains of interest in the various growth conditions and mediums that will be used throughout. Selection of appropriate growth medium, inhibitory medium, incubation times, and initial densities is necessary for planning future aspects of the experiment.
