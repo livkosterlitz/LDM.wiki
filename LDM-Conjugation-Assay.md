@@ -6,6 +6,7 @@
 | Day 1-2 | [Prepare bacterial cultures](#Prepare-bacterial-cultures) ([Step 1](#1) - [4](#4))| 
 | Day 3 | [Isolate bacterial cultures in exponential growth](#Isolate-bacterial-cultures-in-exponential-growth) ([Step 5](#5) - [6](#6)) <br />  [Execute the conjugation assay](#Execute-the-conjugation-assay) | 
 | Day 4 | [Calculate the conjugation rate](#Calculate-the-conjugation-rate)| 
+| NOTE | The days listed reference the **active work days**, there may be more days in between each active day for incubation to allow your cultures to saturate |
 
 ## Materials
 * Petri dishes
@@ -191,7 +192,7 @@
 <img width="100" src="https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/LDM_conjugation_assay/plate_map_conjugation_assay/Images/LDM_equation_well_turbidity.png"> 
 </p>  
 
-<a name="11"></a> 11. Collect estimates of population density for donor and recipient cells for each time point sampled.
+<a name="11"></a> 11. Collect estimates of population density for donor and recipient cells for each time point sampled. (Add agar-selecting extinction probability correction, find in section 6 D)
 > <a name="11.1"></a> 11.1 Count colonies on Petri dishes with selective media to estimate the total population density from culture plated. See example [plating data collection spreadsheet](https://github.com/livkosterlitz/LDM/blob/main/Wiki_Attachments/LDM_conjugation_assay/plate_map_conjugation_assay/Density_plating.pdf) for organization and analysis of multiple timepoints plated. 
 >
 > D<sub>t</sub> = density of donor population at time sampled **t**
