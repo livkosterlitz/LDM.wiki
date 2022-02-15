@@ -16,10 +16,14 @@ The goal here is to establish basic growth characteristics of the individual str
 1. Collecting Bacterial Growth Curves
 > Ensures that the experimenter picks the appropriate incubation time to isolate each strain of interest in the intended period of growth. Typically this is exponential growth. This assay provides the experimenter with the target growth rate that needs to be maintained through the conjugation assay. We note that the modeling assumption is for a constant growth rate; therefore maintaining a maximum growth rate is not required.
 >> Provides the target **ψ** for donors and recipients to be maintained through the conjugation assay
-2. MIC Assays for Characterizing Strains
-> Allows for the purposeful selection of antibiotic concentrations that enable an environment that is simultaneously selecting for transconjugant cells while also counterseletcing against both donor and recipient strains. This ideally yields a zero extinction probability for transconjugant cells, which at times is not possible given the donor or recipient background levels of resistance to a given antibiotic. If this is true, the estimated non-zero extinction probability can be used as a correction factor. This is carried out for both liquid and solid transconjugant-selecting medias used. 
->> Provides the estimate for the transconjugant extinction probability (**π**, see Section 6d in the Supplementary Information for details) 
 
+2. MIC Assays for Characterizing Strains
+> Allows for the purposeful selection of antibiotic concentrations that enable an environment that is simultaneously selecting for transconjugant cells while also counterseletcing against both donor and recipient strains. This ideally yields a zero extinction probability for transconjugant cells, which at times is not possible given the donor or recipient background levels of resistance to a given antibiotic. The selective agent concentrations chosen will be tested in the next step.
+>> Provides MIC concentrations to be tested in verifying extinction probabilities (see below)
+
+3. Verifying Extinction Probabilities 
+> The recent findings of Alexander and MacLean[<sup>**</sup>](https://doi.org/10.1073/pnas.1919672117) suggest that even if a strain is characterized by a certain MIC, there is still a chance that in extremely low densities (ie: 1 cell) a transconjugant lineage will fail to establish and thus produce a non-turbid culture when incubated. Since a later assumption in the equation provided for estimating the conjugation rate is grounded in the idea that even a single transconjugant cell present in transconjugant-selecting medium can establish a population, we need to either confirm this assumption (by demonstrating an extinction probability of zero) or make the proper adjustments to the estimation (if a non-zero extinction probability is gathered) so that our results in subsequent experiments can be interpreted correctly.  
+>> Provides the estimate for the transconjugant extinction probability in liquid and solid media **π<sub>x</sub>**
 ________________________________________________
 
 ### Phase II:   Determining the Conjugation Window 
